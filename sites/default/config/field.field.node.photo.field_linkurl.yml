@@ -1,0 +1,19 @@
+uuid: f5179019-58e0-488b-878c-54e959798330
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_linkurl
+    - node.type.photo
+id: node.photo.field_linkurl
+field_name: field_linkurl
+entity_type: node
+bundle: photo
+label: 'Button URL'
+description: 'For the Header images, specify a URL that this image will link to (optional). Leave this field blank to remove the button from the image caption.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

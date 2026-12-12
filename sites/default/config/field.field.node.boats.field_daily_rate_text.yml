@@ -1,0 +1,19 @@
+uuid: af8064cb-3315-4201-a367-7580d5f64a59
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_daily_rate_text
+    - node.type.boats
+id: node.boats.field_daily_rate_text
+field_name: field_daily_rate_text
+entity_type: node
+bundle: boats
+label: 'Daily Rate'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

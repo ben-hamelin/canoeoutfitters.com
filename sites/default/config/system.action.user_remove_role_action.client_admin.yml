@@ -1,0 +1,14 @@
+uuid: 57e709fe-92fe-4b01-a48e-77e84dd9ace2
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.client_admin
+  module:
+    - user
+id: user_remove_role_action.client_admin
+label: 'Remove the client_admin role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: client_admin

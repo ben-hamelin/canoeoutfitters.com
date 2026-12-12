@@ -1,0 +1,22 @@
+uuid: 38348a9f-04e0-47ce-9518-dd3840832b0a
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.promo_box
+id: node.promo_box.promote
+field_name: promote
+entity_type: node
+bundle: promo_box
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

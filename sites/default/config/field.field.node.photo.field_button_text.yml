@@ -1,0 +1,19 @@
+uuid: d2a67920-50ff-40f4-a214-9a9fff405ffa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_button_text
+    - node.type.photo
+id: node.photo.field_button_text
+field_name: field_button_text
+entity_type: node
+bundle: photo
+label: 'Button Text'
+description: 'Enter the button link text here if you want to use the link option'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

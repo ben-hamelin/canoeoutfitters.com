@@ -1,0 +1,9 @@
+uuid: 4686c082-241e-4127-a27e-967949fe04d9
+langcode: en
+status: true
+dependencies: {  }
+name: 'Equipment Rental Types'
+vid: vocabulary_13
+description: null
+weight: 0
+new_revision: false

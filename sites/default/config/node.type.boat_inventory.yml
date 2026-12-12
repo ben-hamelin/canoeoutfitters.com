@@ -1,0 +1,18 @@
+uuid: 2ecd85c9-d3b9-4d2e-846c-d87adb14d0e4
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main-menu
+    parent: 'main-menu:0:'
+name: 'Boat Sales'
+type: boat_inventory
+description: 'Manage new and used boats listed for sale.'
+help: null
+new_revision: false
+preview_mode: 1
+display_submitted: false

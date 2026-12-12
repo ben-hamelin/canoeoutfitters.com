@@ -1,0 +1,8 @@
+{% set image_src = content.field_header_image|render|striptags|remove_comments|trim %}
+{% set image_caption_override = content.field_header_caption|render|striptags|remove_comments|trim %}
+{% set image_caption = image_caption_override ? image_caption_override : label|render|striptags|remove_comments|trim %}
+<div class="subpage-image-gallery-item">
+    <a class="fancybox-button" rel="subpage-image-gallery" href="{{ image_src }}" title="{{ image_caption }}">
+        <img src="{{ image_src }}" alt="" />
+    </a>
+</div>

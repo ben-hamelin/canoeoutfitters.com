@@ -1,0 +1,29 @@
+uuid: 9ee9efd2-c7c9-482d-a4e8-8353e5f052d4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_page_header_image
+    - node.type.page
+    - node.type.photo
+id: node.page.field_page_header_image
+field_name: field_page_header_image
+entity_type: node
+bundle: page
+label: 'Header Image'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      photo: photo
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

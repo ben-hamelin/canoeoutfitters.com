@@ -1,0 +1,93 @@
+{# Ensure meta tags output #}
+{% set cache_bust = content|render %}
+
+
+<!-- Page Title/Hero -->
+<div class="page-title-hero-text-container clearfix">
+
+    <div class="global-width slide-bottom clearfix">
+
+        <!-- Page Title/Hero -->
+        <h1 class="page-title">{{ label }}</h1>
+
+    </div> <!-- /.global-width.slide-bottom.clearfix -->
+
+    <div class="page-title-hero-sep-badge">
+        <div class="slide-bottom">
+            <img class="st-regis-canoe-outfitters-logo-badge-altered" src="/themes/custom/canoeoutfitters/assets/i/logos/st-regis-canoe-outfitters-logo-badge-altered.svg" alt="St. Regis Canoe Outfitters" />
+        </div> <!-- /.slide-bottom -->
+    </div> <!-- /.page-title-hero-sep-badge -->
+
+</div> <!-- /.page-title-hero-text-container.clearfix -->
+
+<div class="featured-slider-container featured-map slide-bottom clearfix">
+    <div id="map_canvas" style="height:500px; width:100%;"></div>
+</div>
+
+<!--///////////////////////////////////////////////// CONTENT BREAK ////////////////////////////////////////////////////////-->
+
+<!-- Content -->
+<div class="content-container clearfix">
+
+    <div class="global-width clearfix">
+
+        <!-- Content Inner -->
+        <div class="content-container-inner">
+
+
+            <!-- Main Column -->
+            <div class="content-main">
+
+
+
+                <a id="main-content"></a>
+                <div class="page-content slide-right">
+
+
+                    <article class="node node-page view-mode-full clearfix">
+
+
+                        <div class="field field-name-body field-type-text-with-summary field-label-hidden">
+                            <div class="field-items">
+                                <div class="field-item even">
+                                    {{ content.body }}
+                                </div>
+                            </div>
+                        </div>
+
+                    </article>
+
+                    <div class="guided-trip-meta-container">
+                        <div class="guided-trip-meta-item"><span class="fa fa-map fa-fw"></span><span class="label">Miles:</span>
+                            {{ content.field_miles }}</div><div class="guided-trip-meta-item"><span class="fa fa-tree fa-fw"></span>
+                            <span class="label">Number of Portages:</span> {{ content.field_num_portages }}</div>
+                        <div class="guided-trip-meta-item"><span class="fa fa-bed fa-fw"></span><span class="label">Number of Days:</span>
+                            {{ content.field_num_days }}</div></div>
+                    <div style="padding-top:30px;"><a href="/trip-planning/routes" class="button"><span class="fa fa-long-arrow-left"></span>View All Route Suggestions</a></div><div class="addthis-container slide-right">
+                        <script type="text/javascript" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5707b7cb02975f9e"></script>
+                        <div class="addthis_native_toolbox"></div>
+                    </div>
+
+
+                    {{ drupal_view('photo_galleries', 'block_1', content.field_image_gallery|render|striptags|remove_comments|trim) }}
+
+
+
+            </div> <!-- /.content-main -->
+
+
+
+        </div> <!-- /.content-container-inner -->
+
+    </div> <!-- /.global-width.clearfix -->
+
+</div> <!-- /.content-container.clearfix -->
+
+    <script type="text/javascript" src="/themes/custom/canoeoutfitters/assets/js/custom/gmap-init.js"></script>
+    <script type="text/javascript">
+        function google_maps_init() {
+            canoe_kml_filename = "https://www.canoeoutfitters.com{{ content.field_kml_file|render|striptags|remove_comments|trim }}";
+            route_kml_initialize(canoe_kml_filename);
+        };
+    </script>
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyD8dKc8e_jOGcIjUIJouQlACWgrLPf5zWQ&loading=async&callback=google_maps_init&v=3.65"></script>

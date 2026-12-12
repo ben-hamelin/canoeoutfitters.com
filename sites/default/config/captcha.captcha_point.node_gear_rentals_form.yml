@@ -1,0 +1,7 @@
+uuid: 8cd2efb5-7e89-45e8-b062-9dedc2c00ba4
+langcode: en
+status: false
+dependencies: {  }
+formId: node_gear_rentals_form
+captchaType: default
+label: node_gear_rentals_form

@@ -1,0 +1,38 @@
+uuid: ff88bd6f-a46e-49a0-ba67-38306310d2c3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_image_cache
+    - node.type.product
+  module:
+    - image
+id: node.product.field_image_cache
+field_name: field_image_cache
+entity_type: node
+bundle: product
+label: Image
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: ''
+  file_extensions: 'gif jpg jpeg png'
+  max_filesize: '0'
+  max_resolution: ''
+  min_resolution: 100x100
+  alt_field: true
+  alt_field_required: true
+  title_field: true
+  title_field_required: false
+  default_image:
+    uuid: ''
+    alt: ''
+    title: ''
+    width: null
+    height: null
+field_type: image

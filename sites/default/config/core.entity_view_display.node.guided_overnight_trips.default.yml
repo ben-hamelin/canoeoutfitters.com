@@ -1,0 +1,216 @@
+uuid: 661a5431-6256-4c7c-81d4-34dd9de9226f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.guided_overnight_trips.body
+    - field.field.node.guided_overnight_trips.field_experience_level
+    - field.field.node.guided_overnight_trips.field_featured_guided_trips
+    - field.field.node.guided_overnight_trips.field_header_caption
+    - field.field.node.guided_overnight_trips.field_image_gallery
+    - field.field.node.guided_overnight_trips.field_include_sharing_links
+    - field.field.node.guided_overnight_trips.field_linkurl
+    - field.field.node.guided_overnight_trips.field_night_cost
+    - field.field.node.guided_overnight_trips.field_night_cost_complete
+    - field.field.node.guided_overnight_trips.field_night_dates
+    - field.field.node.guided_overnight_trips.field_night_trip_type
+    - field.field.node.guided_overnight_trips.field_page_header_image
+    - field.field.node.guided_overnight_trips.field_promo_boxes
+    - field.field.node.guided_overnight_trips.field_sidebar_blocks
+    - field.field.node.guided_overnight_trips.field_sidebar_menu_description
+    - field.field.node.guided_overnight_trips.field_sidebar_menu_title
+    - field.field.node.guided_overnight_trips.field_slide_title
+    - field.field.node.guided_overnight_trips.field_trip_night_nature
+    - field.field.node.guided_overnight_trips.field_trip_photo
+    - field.field.node.guided_overnight_trips.field_trip_teaser
+    - field.field.node.guided_overnight_trips.field_trips_boat_type
+    - field.field.node.guided_overnight_trips.field_trips_num_days
+    - image.style.1800x900
+    - node.type.guided_overnight_trips
+  module:
+    - datetime_range
+    - image
+    - options
+    - text
+    - user
+id: node.guided_overnight_trips.default
+targetEntityType: node
+bundle: guided_overnight_trips
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_experience_level:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_featured_guided_trips:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_header_caption:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 21
+    region: content
+  field_image_gallery:
+    type: entity_reference_entity_id
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_linkurl:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 20
+    region: content
+  field_night_cost:
+    type: number_integer
+    label: hidden
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_night_cost_complete:
+    type: number_integer
+    label: hidden
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_night_dates:
+    type: daterange_default
+    label: hidden
+    settings:
+      timezone_override: ''
+      format_type: short
+      separator: '-'
+      from_to: both
+    third_party_settings: {  }
+    weight: 18
+    region: content
+  field_night_trip_type:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_page_header_image:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 19
+    region: content
+  field_promo_boxes:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_sidebar_blocks:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: true
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_sidebar_menu_description:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_sidebar_menu_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_slide_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 22
+    region: content
+  field_trip_night_nature:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 14
+    region: content
+  field_trip_photo:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: 1800x900
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 16
+    region: content
+  field_trip_teaser:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 15
+    region: content
+  field_trips_boat_type:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_trips_num_days:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 13
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_include_sharing_links: true

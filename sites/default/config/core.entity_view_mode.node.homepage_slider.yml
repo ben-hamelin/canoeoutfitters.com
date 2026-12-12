@@ -1,0 +1,11 @@
+uuid: 27aa73ba-91fe-4655-b8f6-2464e7e2d020
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.homepage_slider
+label: 'Homepage Slider'
+description: ''
+targetEntityType: node
+cache: true

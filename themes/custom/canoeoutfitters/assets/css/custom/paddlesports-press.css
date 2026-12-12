@@ -1,0 +1,927 @@
+/*
+Website Name: St. Regis Canoe Outfitters
+Description: A responsive website framework, agile and progressively enhanced
+Version: 2.0
+Author: Adworkshop
+Author URI: http://www.adworkshop.com
+*/
+
+  @import url('https://fonts.googleapis.com/css?family=News+Cycle:400,700');
+
+/* ======================================================= */
+/*                        BASE STYLES                      */
+/* ======================================================= */	
+
+  body {
+  font-family: 'News Cycle', sans-serif;  
+  color: #000; 
+  background: #fdfcfa url('/themes/custom/canoeoutfitters/assets/i/patterns/lightpaperfibers.png') repeat scroll left top;
+  }
+
+  @media
+  only screen and (-webkit-min-device-pixel-ratio: 1.5),
+  only screen and (-o-min-device-pixel-ratio: 3/2),
+  only screen and (min--moz-device-pixel-ratio: 1.5),
+  only screen and (min-device-pixel-ratio: 1.5) {
+  
+    body {
+    background-color: #fdfcfa;
+    background-image: url('/themes/custom/canoeoutfitters/assets/i/patterns/lightpaperfibers_@2X.png');
+    background-repeat: repeat;
+    background-attachment: scroll;
+    background-position: left top;
+    background-size: 500px 300px;
+    }
+  
+  }
+
+  b, strong {
+  font-weight: 700;	  
+  }
+
+/* ======================================================= */
+/*                 MISC/GLOBAL SHARED ELEMENTS             */
+/* ======================================================= */	
+
+  /* IntroLoader Overrides */
+  .doubleLoader.theme-light .doubleLoaderTop {
+  /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#ffffff+0,fbfbf9+50,008ac9+100 */
+  background: #ffffff !important; /* Old browsers */
+  background: -moz-linear-gradient(top,  #ffffff 0%, #fbfbf9 50%, #008ac9 100%) !important; /* FF3.6-15 */
+  background: -webkit-linear-gradient(top,  #ffffff 0%,#fbfbf9 50%,#008ac9 100%) !important; /* Chrome10-25,Safari5.1-6 */
+  background: linear-gradient(to bottom,  #ffffff 0%,#fbfbf9 50%,#008ac9 100%) !important; /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffffff', endColorstr='#008ac9',GradientType=0 ) !important; /* IE6-9 */
+  }
+  .doubleLoader.theme-light .doubleLoaderBottom {
+  /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#008bca+0,fbfbf9+50,ffffff+100 */
+  background: #008bca !important; /* Old browsers */
+  background: -moz-linear-gradient(top,  #008bca 0%, #fbfbf9 50%, #ffffff 100%) !important; /* FF3.6-15 */
+  background: -webkit-linear-gradient(top,  #008bca 0%,#fbfbf9 50%,#ffffff 100%) !important; /* Chrome10-25,Safari5.1-6 */
+  background: linear-gradient(to bottom,  #008bca 0%,#fbfbf9 50%,#ffffff 100%) !important; /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#008bca', endColorstr='#ffffff',GradientType=0 ) !important; /* IE6-9 */
+  }
+  .doubleLoader.theme-light .doubleLoaderProgBar {
+  background-color: #000 !important;	  
+  }
+  .doubleLoader.theme-light .doubleLoaderProgBar span {
+  background-color: #fbb03b !important;		  
+  }
+
+  /* ui.toTop */
+  #toTop {
+  color: #000;
+  border-top: 1px dashed #000;
+  border-left: 1px dashed #000;
+  background-color: #008bca;
+  }
+
+  #toTop:hover {
+  color: #008bca; 
+  background-color: #000;	
+  }
+
+/* ======================================================= */
+/*          BASIC FORM ELEMENTS AND FORM OVERRIDES         */
+/* ======================================================= */		
+
+  /* Buttons and Submits */
+  button,
+  a.button,
+  .page-content a.button,
+  input[type="submit"],
+  .form-actions a#edit-cancel {
+  color: #000;    
+  border: 2px solid #000;
+  background: #008bca;
+  }
+
+  button:hover,
+  a.button:hover,
+  .page-content a.button:hover,
+  input[type="submit"]:hover,
+  .form-actions a#edit-cancel:hover {
+  color: #008bca; 
+  background: #000;	  
+  }
+
+/* ======================================================= */
+/*                           HEADER                        */
+/* ======================================================= */  
+
+  header.site-header {
+  border-top: 4px solid #fbb03b;
+  border-bottom: 2px solid #fbb03b;
+  }
+
+  /* Header Tagline/Contact */
+  .header-tagline {
+  font-family: 'News Cycle', sans-serif;
+  color: #000;
+  }
+
+  .header-phone,
+  .header-email {
+  color: #000;  
+  }
+
+  .header-email a {
+  color: #000;  
+  }
+
+  .header-email a:hover {
+  color: #008bca;	  
+  }
+
+  .header-phone span.fa,
+  .header-email span.fa {
+  color: #008bca;
+  }
+
+/* ======================================================= */
+/*                        ADWORKSHOP MENU                  */
+/* ======================================================= */
+
+  /* Mobile Navigation Toggle */
+  .mobileBtnWrapper {
+  top: 28px; 
+  }
+
+  a.mainMenuToggle {
+  color: #000;
+  }
+
+  a.mainMenuToggle:hover {
+  color: #008bca;
+  }  
+
+  /* -- Navigation Styles */
+  ul.adwMenu li > a {
+  color: #000;
+  border-top: 1px solid #000;
+  }
+
+  ul.adwMenu li > a:hover {
+  color: #008bca;
+  }
+
+/* ======================================================= */
+/*                        SECTION PANELS                    */
+/* ======================================================= */
+
+  .section-panel {
+  position: relative;
+  padding: 30px 0;
+  border-top: 8px solid #fbb03b;
+  border-bottom: 8px solid #fbb03b;  
+  background: #fdfcfa url('/themes/custom/canoeoutfitters/assets/i/patterns/lightpaperfibers.png') repeat scroll left top;
+  z-index: 2;
+  }
+
+  @media
+  only screen and (-webkit-min-device-pixel-ratio: 1.5),
+  only screen and (-o-min-device-pixel-ratio: 3/2),
+  only screen and (min--moz-device-pixel-ratio: 1.5),
+  only screen and (min-device-pixel-ratio: 1.5) {
+  
+    .section-panel {
+    background-color: #fdfcfa;
+    background-image: url('/themes/custom/canoeoutfitters/assets/i/patterns/lightpaperfibers_@2X.png');
+    background-repeat: repeat;
+    background-attachment: scroll;
+    background-position: left top;
+    background-size: 500px 300px;
+    }
+  
+  }
+
+  .section-panel.about-us {
+  border-top: none; 
+  }
+
+  .section-panel-title {
+  font-family: 'News Cycle', sans-serif;
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 700;  
+  text-align: center; 
+  color: #006837;  
+  }
+
+  .section-panel-title span.fa {
+  margin: 0 10px 0 0;
+  font-size: 66.66%;
+  color: #39b54a;
+  }
+
+  .section-panel-summary-sep {
+  text-align: center;  
+  }
+
+  .section-panel-summary-sep:before {
+  display: inline-block;
+  content: "";
+  margin: 15px 0;
+  width: 33.33%;
+  height: 1px;
+  border-top: 2px solid #e2e2e0;  
+  border-top: 2px dashed rgba(0, 0, 0, 0.1);    
+  }
+
+  .section-panel-summary {
+  font-family: 'News Cycle', sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  font-weight: 400;
+  font-style: italic;
+  text-align: center;  
+  color: #000;  
+  }
+
+  .section-panel-summary p {
+  margin: 0 0 1em 0;  
+  }
+
+  .section-panel-summary p:last-child {
+  margin: 0;  
+  }
+
+  .section-panel-summary a {
+  font-weight: 600;
+  color: #008bca;
+  text-decoration: underline;
+  }
+
+  .section-panel-summary a:hover {
+  color: #000;
+  text-decoration: none;
+  }
+
+  .section-panel .page-content {
+  margin: 15px 0 0 0;
+  text-align: center;  
+  }
+
+  .section-panel .page-content h2 {
+  font-family: 'News Cycle', sans-serif;
+  font-weight: 700;  
+  color: #000;
+  }
+
+  .page-content h3 {
+  font-family: 'News Cycle', sans-serif;
+  font-weight: 700;  
+  }
+
+  .page-content h4 {
+  font-family: 'News Cycle', sans-serif;
+  font-weight: 700;  
+  }
+
+  .section-panel .page-content p:last-child {
+  margin: 0;  
+  }
+
+  .section-panel .page-content a {		
+  color: #008bca;
+  }
+
+  .section-panel .page-content a:hover {
+  color: #000;
+  }
+
+  .section-panel .page-content ul,
+  .section-panel .page-content ol { 
+  display: inline-table;
+  text-align: left;  
+  }
+
+  .section-panel .page-content hr {
+  border-top: 1px dashed #000;
+  }
+
+  .paddlesports-press-products-grid {
+  margin: 20px 0 -10% 0;
+  }
+
+  .paddlesports-press-product {
+  display: inline-block;
+  width: 100%;
+  margin: 0 0 10% 0;  
+  vertical-align: top;
+  }
+
+  .paddlesports-press-product-image {
+  margin: 0 0 20px 0;	  
+  line-height: 0;
+  }
+
+  .paddlesports-press-product-image img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;	  
+  border: 1px solid #e2e2e0;  
+  border: 1px dashed rgba(0, 0, 0, 0.1);    
+  }
+
+  .paddlesports-press-product-name {
+  font-family: 'News Cycle', sans-serif;
+  font-size: 18px; 
+  line-height: 1.4;
+  font-weight: 700;
+  color: #000;
+  }
+
+  .paddlesports-press-product-teaser {  
+  margin: 10px 0 0 0;
+  padding: 12px 0 0 0;
+  font-family: 'News Cycle', sans-serif;
+  font-size: 12px;
+  line-height: 1.6;
+  font-weight: 400;	  
+  color: #000;
+  border-top: 1px solid #e2e2e0;  
+  border-top: 1px dashed rgba(0, 0, 0, 0.1);    
+  }
+
+  .paddlesports-press-product-teaser img {
+  margin: 0.5em 0 1em 0;  
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  }
+
+  .paddlesports-press-product-teaser p {
+  margin: 0 0 1em 0;  
+  }
+
+  .paddlesports-press-product-teaser p:last-child {  
+  margin: 0; 
+  }
+
+  .paddlesports-press-product-teaser a {
+  font-weight: 600;
+  color: #008bca;
+  text-decoration: underline;
+  }
+
+  .paddlesports-press-product-teaser a:hover {
+  color: #000;
+  text-decoration: none;
+  }
+
+  .paddlesports-press-product-extended-description {
+  display: none;
+  }
+
+  .paddlesports-press-product-listing-call-to-order {
+  margin: 15px 0 0 0;	  
+  }
+
+  .paddlesports-press-product-listing-call-to-order span.desktop-cta {
+  display: none;
+  }
+
+  .subpage-image-gallery-sep:before {
+  border-top: 2px solid #e2e2e0;  
+  border-top: 2px dashed rgba(0, 0, 0, 0.1);  
+  }
+
+/* ======================================================= */
+/*                   SECTION HEADER IMAGES                 */
+/* ======================================================= */
+
+  .section-header-image {
+  position: relative;
+  background-color: transparent;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;   
+  z-index: 1;
+  -moz-box-shadow: inset 0 0 3px rgba(0, 0, 0, 0.3);
+  -webkit-box-shadow: inset 0 0 3px rgba(0, 0, 0, 0.3);
+  box-shadow: inset 0 0 3px rgba(0, 0, 0, 0.3);  
+  }
+
+  .section-header-image.top-aligned {
+  background-position: top center;  
+  }
+
+  .section-header-image.center-aligned {
+  background-position: center center;  
+  }
+
+  .section-header-image.bottom-aligned {
+  background-position: bottom center;  
+  }
+
+/* ======================================================= */
+/*                         SECTION MAP                     */
+/* ======================================================= */
+
+  .section-map-container {
+  position: relative;
+  width: 100%;
+  height: 0;
+  padding: 0 0 66.66% 0;
+  z-index: 1;
+  }
+
+/* ======================================================= */
+/*                       SECTION FOOTER                    */
+/* ======================================================= */
+
+  .section-footer {
+  position: relative;
+  background: #e2e0d7 url('/themes/custom/canoeoutfitters/assets/i/patterns/seamless_paper_texture.png') repeat scroll left top;
+  z-index: 1;  
+  }
+
+  .section-footer-inner {
+  padding: 30px 0;
+  border-top: 8px solid #fbb03b;
+  }
+
+  .section-footer-info {
+  padding: 10px;  
+  background: #008bca;  
+  -webkit-border-radius: 8px;
+  -moz-border-radius: 8px;
+  border-radius: 8px;
+  }
+
+  .section-footer-copyright {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #000;
+  text-align: center;  
+  }
+
+  .section-footer-copyright-title {
+  font-weight: 600; 
+  font-style: italic;  
+  }
+
+  .section-footer-copyright-disclaimer {
+  margin: 5px 0 0 0;
+  font-weight: 400;
+  }
+
+/* ======================================================= */
+/*                        MEDIA QUERIES                    */
+/* ======================================================= */	
+
+  @media all and (min-width: 320px) {
+
+  }
+
+  @media all and (min-width: 480px) {
+
+  }  
+
+  @media all and (min-width: 600px) {
+
+    /**************************************
+    *
+    * ADWORKSHOP MENU
+    *
+    **************************************/	
+    /* Mobile Navigation Toggle */
+    .mobileBtnWrapper {
+    top: 38px;
+    }
+
+    /**************************************
+    *
+    * SECTION PANELS 
+    *
+    **************************************/
+    .section-panel {
+    padding: 40px 0;
+    }
+    .section-panel-title {
+    font-size: 34px;
+    }
+    .section-panel-summary-sep:before {
+    margin: 20px 0;
+    }
+    .section-panel-summary {
+    font-size: 17px;
+    }
+    .section-panel .page-content {
+    margin: 20px 0 0 0;
+    }
+    .paddlesports-press-products-grid {
+    margin: 25px -2.5% -5% -2.5%;  
+    }
+    .paddlesports-press-product {
+    width: 50%;
+    margin: 0 0 5% 0;    
+    padding: 0 2.5%;
+    }
+    .paddlesports-press-product-name {
+    font-size: 19px;
+    }
+
+    /**************************************
+    *
+    * SECTION FOOTER 
+    *
+    **************************************/
+    .section-footer-inner {
+    padding: 35px 0;
+    }
+
+  }
+
+  @media all and (min-width: 768px) {	
+
+  }
+
+  @media all and (min-width: 960px) {
+
+    /**************************************
+    *
+    * ADWORKSHOP MENU
+    *
+    **************************************/	
+    /* Mobile Navigation Toggle */
+    .mobileBtnWrapper {
+    top: 48px;
+    }
+
+    /**************************************
+    *
+    * SECTION PANELS 
+    *
+    **************************************/
+    .section-panel {
+    padding: 50px 0;
+    }
+    .section-panel-title {
+    font-size: 40px;
+    }
+    .section-panel-summary-sep:before {
+    margin: 25px 0;
+    }
+    .section-panel-summary {
+    font-size: 18px;
+    }
+    .section-panel .page-content {
+    margin: 25px 0 0 0;
+    }	
+    .paddlesports-press-products-grid {
+    margin: 30px -2.5% -5% -2.5%;  
+    }
+    .paddlesports-press-product {
+    width: 33.33%;
+    }
+    .paddlesports-press-product-name {
+    font-size: 20px;
+    }
+    .paddlesports-press-product-teaser {  
+    font-size: 13px;
+    }
+
+    /**************************************
+    *
+    * SECTION FOOTER 
+    *
+    **************************************/
+    .section-footer-inner {
+    padding: 40px 0;
+    }
+    .section-footer-info {
+    padding: 10px 15px;  
+    }
+    .section-footer-copyright {
+    font-size: 14px;
+    }
+
+  }
+
+  @media all and (min-width: 1024px) {
+
+  }
+
+  @media all and (min-width: 1100px) {	  
+
+  }
+
+  @media all and (min-width: 1200px) {
+
+    /**************************************
+    *
+    * HEADER 
+    *
+    **************************************/
+    header.site-header {
+    /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#ffffff+0,fbfbf9+50,abd9ee+100 */
+    background: #ffffff; /* Old browsers */
+    background: -moz-linear-gradient(top,  #ffffff 0%, #fbfbf9 50%, #abd9ee 100%); /* FF3.6-15 */
+    background: -webkit-linear-gradient(top,  #ffffff 0%,#fbfbf9 50%,#abd9ee 100%); /* Chrome10-25,Safari5.1-6 */
+    background: linear-gradient(to bottom,  #ffffff 0%,#fbfbf9 50%,#abd9ee 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffffff', endColorstr='#abd9ee',GradientType=0 ); /* IE6-9 */
+    }
+    /* Scrolling State */
+    header.site-header.scrolling {
+    /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#ffffff+0,fbfbf9+50,abd9ee+100&0.94+0,0.94+50,0.94+100 */
+    background: -moz-linear-gradient(top,  rgba(255,255,255,0.94) 0%, rgba(251,251,249,0.94) 50%, rgba(171,217,238,0.94) 100%); /* FF3.6-15 */
+    background: -webkit-linear-gradient(top,  rgba(255,255,255,0.94) 0%,rgba(251,251,249,0.94) 50%,rgba(171,217,238,0.94) 100%); /* Chrome10-25,Safari5.1-6 */
+    background: linear-gradient(to bottom,  rgba(255,255,255,0.94) 0%,rgba(251,251,249,0.94) 50%,rgba(171,217,238,0.94) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#f0ffffff', endColorstr='#f0abd9ee',GradientType=0 ); /* IE6-9 */
+    }
+    /* Header Logo */
+    .header-logo,
+    header.site-header.scrolling .header-logo {
+    width: 120px
+    }
+    /* Header Tagline/Contact */
+    .header-phone {
+    border-left: 1px dashed #000;
+    }
+
+    /**************************************
+    *
+    * ADWORKSHOP MENU
+    *
+    **************************************/	
+    /* ADW Navigation */
+    nav#mainMenu { 
+    border: 1px solid #fbb03b;
+    border-bottom: none;  
+    /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#ffffff+0,fbb03b+100 */
+    background: #ffffff; /* Old browsers */
+    background: -moz-linear-gradient(top, #ffffff 0%, #fbb03b 100%); /* FF3.6-15 */
+    background: -webkit-linear-gradient(top, #ffffff 0%,#fbb03b 100%); /* Chrome10-25,Safari5.1-6 */
+    background: linear-gradient(to bottom, #ffffff 0%,#fbb03b 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffffff', endColorstr='#fbb03b',GradientType=0 ); /* IE6-9 */
+    }
+    /* -- Navigation Styles*/
+    nav#mainMenu ul.adwMenu > li {
+    border-right: 1px solid #fbb03b;
+    }
+    nav#mainMenu ul.adwMenu li > a:hover {
+    color: #fff;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.15);  
+    }
+
+    /**************************************
+    *
+    * SECTION PANELS 
+    *
+    **************************************/
+    .section-panel {
+    padding: 60px 0;
+    }
+    header.site-header + .section-panel {
+    margin-top: 146px !important; 
+    }
+    .section-panel-title {
+    font-size: 46px;
+    }
+    .section-panel-summary-sep:before {
+    margin: 30px 0;
+    }
+    .section-panel-summary {
+    font-size: 19px;
+    }
+    .section-panel .page-content {
+    margin: 30px 0 0 0;
+    }
+    .paddlesports-press-products-grid {
+    margin: 35px -2.5% -5% -2.5%;  
+    }
+    .paddlesports-press-product-name {
+    font-size: 21px;
+    }
+    .paddlesports-press-product-listing-call-to-order span.mobile-cta {
+    display: none;
+    }
+    .paddlesports-press-product-listing-call-to-order span.desktop-cta {
+    display: inline;	
+    font-family: 'News Cycle', sans-serif;
+    font-size: 16px; 
+    line-height: 1.4;
+    font-weight: 700;
+    color: #006837;
+    text-transform: uppercase;
+    }  	
+    .paddlesports-press-product-listing-call-to-order span.desktop-cta span.fa {
+    margin: 0 5px 0 0;
+    vertical-align: middle;
+    color: #39b54a;
+    }	
+    .paddlesports-press-product-listing-call-to-order span.desktop-cta a {
+    color: #008bca;
+    text-decoration: underline;	  
+    }	
+    .paddlesports-press-product-listing-call-to-order span.desktop-cta a:hover {
+    color: #000;
+    text-decoration: none;	  
+    }
+    .subpage-image-gallery-sep {
+    text-align: center;  
+    }
+
+    /**************************************
+    *
+    * SECTION MAP 
+    *
+    **************************************/
+    .section-map-container {
+    padding: 0 0 50% 0;
+    }
+
+    /**************************************
+    *
+    * SECTION FOOTER 
+    *
+    **************************************/
+    .section-footer-inner {
+    padding: 45px 0;
+    }
+    .section-footer-info {
+    padding: 10px 20px;  
+    }
+    .section-footer-copyright {
+    font-size: 15px;
+    }
+
+  }
+
+  @media all and (min-width: 1400px) {
+
+    /**************************************
+    *
+    * HEADER
+    *
+    **************************************/
+    /* Header Logo */
+    .header-logo,
+    header.site-header.scrolling .header-logo {
+    width: 140px
+    }
+    
+    /**************************************
+    *
+    * SECTION PANELS 
+    *
+    **************************************/
+    .section-panel {
+    padding: 70px 0;
+    }
+    header.site-header + .section-panel {
+    margin-top: 166px !important; 
+    }
+    .section-panel-title {
+    font-size: 52px;
+    }
+    .section-panel-summary-sep:before {
+    margin: 35px 0;
+    }
+    .section-panel-summary {
+    font-size: 20px;
+    }
+    .section-panel .page-content {
+    margin: 35px 0 0 0;
+    }
+    .paddlesports-press-products-grid {
+    margin: 40px -2.5% -5% -2.5%;  
+    }
+    .paddlesports-press-product-name {
+    font-size: 22px;
+    }
+    .paddlesports-press-product-teaser {  
+    font-size: 14px;
+    }
+
+    /**************************************
+    *
+    * SECTION FOOTER 
+    *
+    **************************************/
+    .section-footer-inner {
+    padding: 50px 0;
+    }
+
+  }
+
+  @media all and (min-width: 1600px) {
+
+    /**************************************
+    *
+    * HEADER
+    *
+    **************************************/
+    /* Header Logo */
+    .header-logo,
+    header.site-header.scrolling .header-logo {
+    width: 160px
+    }
+    
+    /**************************************
+    *
+    * SECTION PANELS 
+    *
+    **************************************/
+    .section-panel {
+    padding: 80px 0;
+    }
+    header.site-header + .section-panel {
+    margin-top: 186px !important; 
+    }
+    .section-panel-title {
+    font-size: 58px;
+    }
+    .section-panel-summary-sep:before {
+    margin: 40px 0;
+    }
+    .section-panel-summary {
+    font-size: 21px;
+    }
+    .section-panel .page-content {
+    margin: 40px 0 0 0;
+    }
+    .paddlesports-press-products-grid {
+    margin: 45px -2.5% -5% -2.5%;  
+    }
+    .paddlesports-press-product-name {
+    font-size: 23px;
+    }
+
+    /**************************************
+    *
+    * SECTION FOOTER 
+    *
+    **************************************/
+    .section-footer-inner {
+    padding: 55px 0;
+    }
+
+  }
+
+  @media all and (min-width: 1800px) {	
+
+    /**************************************
+    *
+    * HEADER
+    *
+    **************************************/
+    /* Header Logo */
+    .header-logo,
+    header.site-header.scrolling .header-logo {
+    width: 180px
+    }
+    
+    /**************************************
+    *
+    * SECTION PANELS 
+    *
+    **************************************/
+    .section-panel {
+    padding: 90px 0;
+    }
+    header.site-header + .section-panel {
+    margin-top: 206px !important; 
+    }
+    .section-panel-title {
+    font-size: 64px;
+    }
+    .section-panel-summary-sep:before {
+    margin: 45px 0;
+    }
+    .section-panel-summary {
+    font-size: 22px;
+    }
+    .section-panel .page-content {
+    margin: 45px 0 0 0;
+    }
+    .paddlesports-press-products-grid {
+    margin: 50px -2.5% -5% -2.5%;  
+    }
+    .paddlesports-press-product-name {
+    font-size: 24px;
+    }
+
+    /**************************************
+    *
+    * SECTION MAP 
+    *
+    **************************************/
+    .section-map-container {
+    padding: 0 0 33.33% 0;
+    }
+
+    /**************************************
+    *
+    * SECTION FOOTER 
+    *
+    **************************************/
+    .section-footer-inner {
+    padding: 60px 0;
+    }
+
+  }

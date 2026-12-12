@@ -1,0 +1,19 @@
+uuid: 5ed1c277-01c6-4440-b0e0-4f70c5a5a6ad
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_header_caption
+    - node.type.guided_overnight_trips
+id: node.guided_overnight_trips.field_header_caption
+field_name: field_header_caption
+entity_type: node
+bundle: guided_overnight_trips
+label: 'Image Caption'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

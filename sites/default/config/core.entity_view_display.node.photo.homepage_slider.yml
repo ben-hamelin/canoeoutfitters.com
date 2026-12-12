@@ -1,0 +1,68 @@
+uuid: 70bc9726-e7d1-4d2f-8e5c-e7c9ead7ab0e
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.homepage_slider
+    - field.field.node.photo.field_button_text
+    - field.field.node.photo.field_header_caption
+    - field.field.node.photo.field_header_image
+    - field.field.node.photo.field_linkurl
+    - field.field.node.photo.field_slide_title
+    - field.field.node.photo.taxonomy_vocabulary_5
+    - node.type.photo
+  module:
+    - image
+    - user
+id: node.photo.homepage_slider
+targetEntityType: node
+bundle: photo
+mode: homepage_slider
+content:
+  field_button_text:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_header_caption:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_header_image:
+    type: image_url
+    label: hidden
+    settings:
+      image_style: 1800x900
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_linkurl:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_slide_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  taxonomy_vocabulary_5: true

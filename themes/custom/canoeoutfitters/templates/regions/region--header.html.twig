@@ -1,0 +1,59 @@
+{#
+/**
+ * @file
+ * Bartik's theme implementation to display a header region.
+ *
+ * Available variables:
+ * - content: The content for this region, typically blocks.
+ * - attributes: HTML attributes for the region div.
+ * - region: The name of the region variable as defined in the theme's
+ *   .info.yml file.
+ *
+ * @see template_preprocess_region()
+ */
+#}
+
+<!-- Header -->
+<header role="banner" class="site-header clearfix">
+
+    <div class="global-width clearfix">
+
+        <!-- Header Logo -->
+        <div class="header-logo">
+            <a href="/">
+              <img class="st-regis-canoe-outfitters-logo-altered" src="/themes/custom/canoeoutfitters/assets/i/logos/st-regis-canoe-outfitters-logo-altered.svg" alt="St. Regis Canoe Outfitters" />
+            </a>
+        </div>
+
+        <!--Mobile Btn Set-->
+        <div class="mobileBtnWrapper">
+            <a href="#menu" class="mainMenuToggle fa fa-th-list"></a>
+        </div>
+        <!--END Mobile Btn Set-->
+
+        <!--Main Navigation-->
+        <nav id="mainMenu" role="navigation" class="menuContainer">
+
+            {{ content }}
+
+        </nav>
+        <!--END Main Navigation-->
+
+        <!-- Header Tagline/Contact -->
+        <div class="header-tagline-contact-container">
+            <div class="header-tagline">Helping people fall in love with wild places since 1984...</div>
+            <div class="header-phone"><span class="fa fa-phone"></span>518-891-1838</div>
+            <div class="header-email"><span class="fa fa-envelope"></span><a href="mailto:info@canoeoutfitters.com">info@canoeoutfitters.com</a></div>
+            <div class="header-email header-book-now"><a href="https://fareharbor.com/embeds/book/canoeoutfitters/items/?full-items=yes" class="button">
+                          Book Your Trip
+<span class="fa fa-long-arrow-right"></span></a>
+        </div>
+        </div>
+        <!-- END Header Tagline/Contact -->
+
+    </div> <!-- /.global-width.clearfix -->
+
+</header> <!-- /header.site-header.clearfix -->
+
+
+<!--///////////////////////////////////////////////// CONTENT BREAK ////////////////////////////////////////////////////////-->

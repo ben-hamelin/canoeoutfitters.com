@@ -1,0 +1,30 @@
+uuid: 8153ec1f-1e02-4781-9652-3eb07f5e4b35
+langcode: und
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_night_trip_type
+field_name: field_night_trip_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: 'Guided trips - Camping'
+      label: 'Guided trips - Camping'
+    -
+      value: 'Guided trips - Destination'
+      label: 'Guided trips - Destination'
+    -
+      value: 'Guided trips - Day'
+      label: 'Guided trips - Day'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

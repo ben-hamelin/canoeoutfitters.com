@@ -1,0 +1,23 @@
+uuid: 77233d3e-7502-48a8-8341-935f16f4671f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.paddle_sports_press
+  module:
+    - text
+id: node.paddle_sports_press.body
+field_name: body
+entity_type: node
+bundle: paddle_sports_press
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+field_type: text_with_summary

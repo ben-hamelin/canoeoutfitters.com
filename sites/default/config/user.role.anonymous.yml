@@ -1,0 +1,16 @@
+uuid: fe79280a-2f3c-4c26-822c-a052c5c1bf6c
+langcode: en
+status: true
+dependencies:
+  module:
+    - sitemap
+    - system
+_core:
+  default_config_hash: 6WavjUYXIegP9AAg2zXGx54MWIVoomC3SZhNiqe-Dyk
+id: anonymous
+label: 'anonymous user'
+weight: 0
+is_admin: false
+permissions:
+  - 'access content'
+  - 'access sitemap'

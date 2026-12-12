@@ -1,0 +1,21 @@
+uuid: a61b9563-16ac-4277-aa20-7d9f9409b850
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_maps_hero
+    - node.type.page
+  module:
+    - text
+id: node.page.field_maps_hero
+field_name: field_maps_hero
+entity_type: node
+bundle: page
+label: 'Maps Hero'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

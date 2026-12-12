@@ -1,0 +1,19 @@
+uuid: 8d1bec9e-7ce2-44ce-a9ac-019bbbdd1c5f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_rates_2_text
+    - node.type.boats
+id: node.boats.field_rates_2_text
+field_name: field_rates_2_text
+entity_type: node
+bundle: boats
+label: 'DR* for 3 to 4 days OR for 4+ boats'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

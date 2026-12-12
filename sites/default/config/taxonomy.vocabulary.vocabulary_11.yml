@@ -1,0 +1,9 @@
+uuid: 2df785af-cff4-4328-a94e-c978d589551e
+langcode: en
+status: true
+dependencies: {  }
+name: Manufacturer
+vid: vocabulary_11
+description: null
+weight: 0
+new_revision: false

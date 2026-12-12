@@ -1,0 +1,20 @@
+name: Canoe Outfitters
+description: A custom Drupal theme developed for St. Regis Canoe Outfitters.
+type: theme
+core_version_requirement: ">=9"
+base theme: stable9
+
+libraries:
+  - canoeoutfitters/custom-css
+  - canoeoutfitters/custom-js
+
+# Define regions
+regions:
+  header: 'Header'
+  content: 'Main content'
+  footer: 'Footer'
+
+libraries-override:
+  core/jquery: canoeoutfitters/jquery
+  core/jquery.once: canoeoutfitters/jquery.once
+  webform/webform.element.managed_file: false #This fixes file upload progress jQuery issue

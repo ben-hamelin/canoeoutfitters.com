@@ -1,0 +1,46 @@
+uuid: f25181cd-59c1-457f-8101-ab3d5fd10cab
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.home_page.body
+    - field.field.node.home_page.field_featured_slider
+    - field.field.node.home_page.field_hero_text
+    - node.type.home_page
+  module:
+    - text
+    - user
+id: node.home_page.default
+targetEntityType: node
+bundle: home_page
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_featured_slider:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: homepage_slider
+      link: false
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_hero_text:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

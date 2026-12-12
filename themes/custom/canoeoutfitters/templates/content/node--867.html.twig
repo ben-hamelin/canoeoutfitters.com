@@ -1,0 +1,192 @@
+{# Ensure meta tags output #}
+{% set cache_bust = content|render %}
+
+
+<!-- Page Title/Hero -->
+<div class="page-title-hero-text-container clearfix">
+
+    <div class="global-width slide-bottom clearfix">
+
+        <!-- Page Title/Hero -->
+        <h1 class="page-title">{{ label }}</h1>
+
+        {% if content.field_hero_text|render|striptags|remove_comments %}
+            <div class="hero-text-sep"></div><div class="hero-text">{{ content.field_hero_text }}</div>
+        {% endif %}
+
+
+    </div> <!-- /.global-width.slide-bottom.clearfix -->
+
+    <div class="page-title-hero-sep-badge">
+        <div class="slide-bottom">
+            <img class="st-regis-canoe-outfitters-logo-badge-altered" src="/themes/custom/canoeoutfitters/assets/i/logos/st-regis-canoe-outfitters-logo-badge-altered.svg" alt="St. Regis Canoe Outfitters" />
+        </div> <!-- /.slide-bottom -->
+    </div> <!-- /.page-title-hero-sep-badge -->
+
+</div> <!-- /.page-title-hero-text-container.clearfix -->
+
+
+<!--///////////////////////////////////////////////// CONTENT BREAK ////////////////////////////////////////////////////////-->
+
+{% if content.field_page_header_image|render|striptags|remove_comments %}
+<div class="featured-slider-container slide-bottom clearfix">
+    <div id="featured-slider" class="royalSlider heroSlider rsMinW">
+        {{ content.field_page_header_image }}
+    </div> <!-- /#featured-slider.royalSlider.heroSlider.rsMinW --><!-- Featured Slider Captions -->
+    <div class="featured-slider-caption-container"></div></div> <!-- /.featured-slider-container.slide-bottom.clearfix -->
+{% endif %}
+
+<!--///////////////////////////////////////////////// CONTENT BREAK ////////////////////////////////////////////////////////-->
+
+
+<!-- Content -->
+<div class="content-container clearfix">
+
+    <div class="global-width clearfix">
+
+        <!-- Content Inner -->
+        <div class="content-container-inner">
+
+
+            <!-- Main Column -->
+            <div class="content-main">
+
+                <a id="main-content"></a>
+                <div class="page-content slide-right">
+
+                    <article class="node-863 node node-page view-mode-full clearfix">
+
+                        <div class="field field-name-body field-type-text-with-summary field-label-hidden">
+                            <div class="field-items">
+                                <div class="field-item even">
+                                    {{ content.body }}
+                                </div>
+                            </div>
+                        </div>
+
+                    </article>
+
+                    <div id="map" style="width: 100%; height: 400px;"></div>
+
+                    <div class="subpage-featured-map-sep"></div>
+
+                    <div class="page-content">
+
+                        <div class="page-content">
+                            <h2>Saranac River Paddlesports Base</h2><p class="location-address"><h>73 Dorsey Street, Saranac Lake, NY 12983</h></p><a class="button" href="/about/directions/saranac-river-paddlesports-base">Get Directions<span class="fa fa-map-marker"></span></a><hr>
+                            {#<h2>Floodwood Outpost</h2><p class="location-address"><h>875 Floodwood Road Saranac Lake, NY 12983</h></p><a class="button" href="/about/directions/floodwood-outpost">Get Directions<span class="fa fa-map-marker"></span></a><hr>#}
+                        </div>
+
+                    </div>
+
+
+                    <div class="addthis-container slide-right">
+                        <script type="text/javascript" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5707b7cb02975f9e"></script>
+                        <div class="addthis_native_toolbox"></div>
+                    </div>
+
+
+                    {{ drupal_view('photo_galleries', 'block_1', content.field_image_gallery|render|striptags|remove_comments|trim) }}
+
+
+
+                </div> <!-- /.content-main -->
+
+
+            <!-- Sidebar -->
+            <div class="content-sidebar">
+
+                <!-- Sidebar Block - Subnav -->
+                <div class="sidebar-block subnavigation slide-left">
+                    {% if content.field_sidebar_menu_title|render|striptags|remove_comments|trim %}
+                        <div class="subnavigation-section-info">
+                            <div class="subnavigation-section-info-inner">
+                                <div class="subnavigation-section-title">
+                                    <span class="font-icon-select-3 font-icon-select-3-e852"></span>{{ content.field_sidebar_menu_title }}
+                                </div>
+                                <div class="subnavigation-section-teaser">{{ content.field_sidebar_menu_description }}</div>
+                            </div>
+                        </div>
+                    {% endif %}
+                    <nav id="sidebarMenu" class="menuContainer">
+                        {{ sidebar_nav_block_output }}
+                    </nav>
+                </div> <!-- /.sidebar-block.subnavigation.slide-left -->
+
+                {{ content.field_sidebar_blocks }}
+
+            </div> <!-- /.content-sidebar -->
+
+        </div> <!-- /.content-container-inner -->
+
+    </div> <!-- /.global-width.clearfix -->
+
+</div> <!-- /.content-container.clearfix -->
+
+<script type="text/javascript" src="https://maps.google.com/maps/api/js?key=AIzaSyD8dKc8e_jOGcIjUIJouQlACWgrLPf5zWQ"></script>
+
+    <script type="text/javascript">
+
+        var markers     = [];
+        var coords      = [];
+        var infoWindows = [];
+
+        jQuery(document).ready(function(){
+
+            var map = new google.maps.Map(document.getElementById('map'), {
+                zoom: 10,
+                center: {lat: 44.3334, lng: -74.26935},
+                scrollwheel: false,
+            });
+
+            var coords_1 = {lat: 44.3277, lng: -74.1327};
+            coords.push(coords_1);
+            var infoWindow_1 = new google.maps.InfoWindow({
+                content: "<a href=\"/node/868\">Saranac Lake Paddlesports Base</a><br/>73 Dorsey Street, Saranac Lake, NY 12983"
+            });
+
+            infoWindows.push(infoWindow_1);
+
+            var marker_1 = new google.maps.Marker({
+                position: coords_1,
+                map: map,
+                title: "Saranac Lake Paddlesports Base"
+            });
+
+
+            marker_1.addListener("click", function() {
+                jQuery(infoWindows).each(function(){
+                    this.close();
+                });
+                infoWindow_1.open(map, marker_1);
+            });
+
+            markers.push(marker_1);
+
+/*
+            var coords_2 = {lat: 44.3391, lng: -74.406};
+            coords.push(coords_2);
+            var infoWindow_2 = new google.maps.InfoWindow({
+                content: "<a href=\"/node/869\">Floodwood Outpost</a><br/>875 Floodwood Road Saranac Lake, NY 12983"
+            });
+
+            infoWindows.push(infoWindow_2);
+
+            var marker_2 = new google.maps.Marker({
+                position: coords_2,
+                map: map,
+                title: "Floodwood Outpost"
+            });
+
+
+            marker_2.addListener("click", function() {
+                jQuery(infoWindows).each(function(){
+                    this.close();
+                });
+                infoWindow_2.open(map, marker_2);
+            });
+
+            markers.push(marker_2);*/
+
+        });
+    </script>

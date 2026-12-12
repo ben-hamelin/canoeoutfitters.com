@@ -1,0 +1,22 @@
+uuid: 3d9db94b-31ca-498e-88ed-c0c22f16e15e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_boat_weight
+    - node.type.boat_inventory
+id: node.boat_inventory.field_boat_weight
+field_name: field_boat_weight
+entity_type: node
+bundle: boat_inventory
+label: Weight
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: ''
+    _error_element: 'default_value_widget][field_boat_weight][0][value'
+default_value_callback: ''
+settings: {  }
+field_type: string

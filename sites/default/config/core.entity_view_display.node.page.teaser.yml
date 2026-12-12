@@ -1,0 +1,78 @@
+uuid: b63d43b7-8817-4a80-bc95-f3d3c69bb884
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.page.body
+    - field.field.node.page.field_contact_hero
+    - field.field.node.page.field_contact_title
+    - field.field.node.page.field_featured_guided_trips
+    - field.field.node.page.field_form_output
+    - field.field.node.page.field_gallery_hero
+    - field.field.node.page.field_gallery_title
+    - field.field.node.page.field_hero_text
+    - field.field.node.page.field_image_gallery
+    - field.field.node.page.field_include_sharing_links
+    - field.field.node.page.field_legacy_nid
+    - field.field.node.page.field_maps_hero
+    - field.field.node.page.field_maps_title
+    - field.field.node.page.field_meta_tags
+    - field.field.node.page.field_page_header_image
+    - field.field.node.page.field_permanent
+    - field.field.node.page.field_promo_boxes
+    - field.field.node.page.field_show_caption
+    - field.field.node.page.field_show_product_category
+    - field.field.node.page.field_sidebar_blocks
+    - field.field.node.page.field_sidebar_menu_description
+    - field.field.node.page.field_sidebar_menu_title
+    - field.field.node.page.field_views
+    - field.field.node.page.field_vimeo_id
+    - field.field.node.page.field_youtube_id
+    - node.type.page
+  module:
+    - text
+    - user
+_core:
+  default_config_hash: 8BgdRtLbtQ0F__o0FHSH0Mx5fvXOra9tfT1GmNKbRYw
+id: node.page.teaser
+targetEntityType: node
+bundle: page
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    weight: 101
+    region: content
+hidden:
+  field_contact_hero: true
+  field_contact_title: true
+  field_featured_guided_trips: true
+  field_form_output: true
+  field_gallery_hero: true
+  field_gallery_title: true
+  field_hero_text: true
+  field_image_gallery: true
+  field_include_sharing_links: true
+  field_legacy_nid: true
+  field_maps_hero: true
+  field_maps_title: true
+  field_meta_tags: true
+  field_page_header_image: true
+  field_permanent: true
+  field_promo_boxes: true
+  field_show_caption: true
+  field_show_product_category: true
+  field_sidebar_blocks: true
+  field_sidebar_menu_description: true
+  field_sidebar_menu_title: true
+  field_views: true
+  field_vimeo_id: true
+  field_youtube_id: true

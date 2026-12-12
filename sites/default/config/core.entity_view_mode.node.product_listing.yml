@@ -1,0 +1,11 @@
+uuid: 6f987f27-6b6a-47a9-a650-5b36347538c0
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.product_listing
+label: 'Product Listing'
+description: ''
+targetEntityType: node
+cache: true

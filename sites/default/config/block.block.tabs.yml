@@ -1,0 +1,20 @@
+uuid: af6bb575-56a2-4aa4-8d2b-8e15cf3e5191
+langcode: en
+status: true
+dependencies:
+  theme:
+    - canoeoutfitters
+id: tabs
+theme: canoeoutfitters
+region: content
+weight: -3
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }

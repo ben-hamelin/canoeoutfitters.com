@@ -1,0 +1,23 @@
+uuid: 308d5b0a-d4eb-4a78-9a30-80a7bc8167eb
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.guided_overnight_trips
+  module:
+    - node
+id: guided_trips
+label: 'Guided Trips'
+type: 'canonical_entities:node'
+pattern: '/guided-trips/[node:title]'
+selection_criteria:
+  f953e9ae-1211-4e33-b043-d58f66b4421d:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      guided_overnight_trips: guided_overnight_trips
+selection_logic: and
+weight: -5
+relationships: {  }

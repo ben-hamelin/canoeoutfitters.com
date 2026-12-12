@@ -1,0 +1,456 @@
+/*
+Website Name: St. Regis Canoe Outfitters
+Description: A responsive website framework, agile and progressively enhanced
+Version: 2.0
+Author: Adworkshop
+Author URI: http://www.adworkshop.com
+*/
+
+/* ======================================================= */
+/*                   DEVELOPER OVERRIDES                   */
+/* ======================================================= */
+
+/* Content in user created tables are not the same font size as p tags and that's confusing them */
+.page-content table td p{
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+/* On some browsers (at least chrome) collapsed fieldsets were overlapping eachother */
+/* see /rentals-services/food-packing-service */
+html.js  fieldset.collapsed {
+    height: auto;
+}
+
+/* enews footer block quick styling */
+.node-757.node-teaser h2 a {
+    display: inline-block;
+    width: auto;
+    margin: 0 5px 0 0;
+    padding: 15px 30px;
+    font-family: 'Source Sans Pro', sans-serif;
+    font-size: 13px;
+    line-height: 1;
+    font-weight: 600;
+    font-style: normal;
+    color: #aead77;
+    text-decoration: none;
+    text-align: center;
+    text-transform: uppercase;
+    outline: none;
+    border: 2px solid #4c4c2f;
+    background: #6e6f44;
+    -webkit-border-radius: 0;
+    -moz-border-radius: 0;
+    border-radius: 0;
+    -webkit-transition: all linear 0.2s;
+    -moz-transition: all linear 0.2s;
+    -o-transition: all linear 0.2s;
+    -ms-transition: all linear 0.2s;
+    transition: all linear 0.2s;
+}
+
+.node-757.node-teaser h2 a:hover {
+    color: #e4e4d3;
+    background: #4c4c2f;
+}
+
+.node-757.node-teaser ul.links.inline {
+    display: none;
+}
+
+/* ------------------------------------------ */
+/* idk, they wanted to shorten up the form    */
+/* see /rentals-services/food-packing-service */
+/* ------------------------------------------ */
+
+@media all and (min-width: 600px) {
+
+    /* phone and email */
+    .form-item-phone-number
+    ,.form-item-email-food-form{
+        display:inline-block;
+        width: 50%;
+        vertical-align: top;
+    }
+
+    .form-item-phone-number{
+        padding-right: 15px;
+    }
+
+    .form-item-email-food-form{
+        padding-left: 15px;
+    }
+
+    /* people we're packing for */
+
+    .form-item-total-persons-we-are-packing-for--men
+    ,.form-item-total-persons-we-are-packing-for--women
+    ,.form-item-total-persons-we-are-packing-for--children{
+        display: inline-block;
+        width: 33%;
+        vertical-align: top;
+    }
+
+    .form-item-total-persons-we-are-packing-for--men{
+        padding-right: 15px;
+    }
+
+    .form-item-total-persons-we-are-packing-for--women{
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    .form-item-total-persons-we-are-packing-for--children{
+        padding-left: 15px;
+    }
+
+
+    /* appetite */
+
+    .form-item-appetite--light-eaters
+    ,.form-item-appetite--hearty-eaters
+    ,.form-item-appetite--real-hungry-eaters{
+        display: inline-block;
+        width: 33%;
+        vertical-align: top;
+    }
+
+    .form-item-appetite--light-eaters{
+        padding-right: 15px;
+    }
+
+    .form-item-appetite--hearty-eaters{
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    .form-item-appetite--real-hungry-eaters{
+        padding-left: 15px;
+    }
+
+
+    /* breakfast */
+    #edit-fieldset-breakfast-all-include-preserves--2 .form-item{
+        display:inline-block;
+        width: 50%;
+        vertical-align: top;
+        padding-right: 15px;
+    }
+
+    #edit-fieldset-breakfast-all-include-preserves--2 .form-item:nth-child(odd){
+        padding-right: 0px;
+        padding-left: 15px;
+    }
+
+    /* lunch */
+    #edit-fieldset-drink-mix-available-at-your-request--2 .form-item{
+        display:inline-block;
+        width: 50%;
+        vertical-align: top;
+        padding-right: 15px;
+    }
+
+    #edit-fieldset-drink-mix-available-at-your-request--2 .form-item:nth-child(odd){
+        padding-right: 0px;
+        padding-left: 15px;
+    }
+
+    /* dinners */
+    #edit-fieldset-dinners--2 .form-item{
+        display:inline-block;
+        width: 50%;
+        vertical-align: top;
+        padding-right: 15px;
+    }
+
+    #edit-fieldset-dinners--2 .form-item:nth-child(odd){
+        padding-right: 0px;
+        padding-left: 15px;
+    }
+
+    /* drinks */
+    #edit-fieldset-beverages-indicate-total-servings--2 .form-item{
+        display:inline-block;
+        width: 50%;
+        vertical-align: top;
+        padding-right: 15px;
+    }
+
+    #edit-fieldset-beverages-indicate-total-servings--2 .form-item:nth-child(odd){
+        padding-right: 0px;
+        padding-left: 15px;
+    }
+
+    /* Staples and Supplies */
+    .form-item-staples-please-check-your-preferences
+    ,.form-item-supples-we-provide{
+        display:inline-block;
+        width: 50%;
+        vertical-align: top;
+        padding-right: 15px;
+    }
+
+    .form-item-supples-we-provide{
+        padding-right: 0px;
+        padding-left: 15px;
+    }
+
+    form#webform-client-form-1146 > div {
+        font-size: 14px;
+    }
+
+    form input.js-form-file {
+        font-size: revert;
+    }
+
+}
+
+/* ======================================================= */
+/*                        Canoe Rentals                    */
+/* ======================================================= */
+
+/* make the table captions look like h2 */
+.view--boat-rentals table caption {
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+    background: none;
+    border: none;
+    margin: 0 0 10px 0;
+    font-family: 'Goudy Bookletter 1911', serif;
+    font-size: 34px;
+    line-height: 1.3;
+    color: #29432a;
+    font-weight: 400;
+    text-transform: capitalize;
+    padding: 8px 0px;
+}
+
+@media all and (max-width: 807px) {
+
+    /* shrink table header font */
+    .page-node-871 .page-content table th{
+        font-size: 12px;
+        font-weight: 300;
+    }
+
+    /* get rid of the depth column */
+    .page-node-871 tr td:nth-child(5),
+    .page-node-871 tr th:nth-child(5){
+        display: none;
+    }
+
+}
+
+@media all and (max-width: 689px) {
+
+    /* get rid of the use collumn
+    .page-node-871 tr td:nth-child(8),
+    .page-node-871 tr th:nth-child(8){
+    display: none;
+    }*/
+
+}
+
+@media all and (max-width: 600px) {
+
+    /* get rid of the depth collumn */
+    .page-node-871 tr td:nth-child(6),
+    .page-node-871 tr th:nth-child(6){
+        display: none;
+    }
+
+}
+
+@media all and (max-width: 531px) {
+
+    /* remove 'hull' column */
+    .page-node-871 tr td:nth-child(2),
+    .page-node-871 tr th:nth-child(2){
+        display: none;
+    }
+
+}
+
+@media all and (max-width: 474px) {
+
+    /* for 3+ days collumn nixed
+    .page-node-871 tr td:nth-child(10),
+    .page-node-871 tr th:nth-child(10){
+    display: none;
+    }*/
+
+}
+
+@media all and (max-width: 421px) {
+
+    /* make the font size and cell padding smaller */
+    .page-node-871 .page-content table th,
+    .page-node-871 .page-content table tr{
+        font-size: 10px;
+        padding: 5px 5px;
+    }
+
+    .page-node-871 .page-content table td{
+        font-size: 10px;
+    }
+
+}
+
+
+@media all and (max-width: 369px) {
+
+    /* for 3+ days collumn nixed
+    .page-node-871 tr td:nth-child(7),
+    .page-node-871 tr th:nth-child(7){
+    display: none;
+    }*/
+
+}
+
+/* ben handling tables - ridiculous */
+
+table.large-only {display: none;}
+
+@media all and (min-width: 600px) {
+
+    table.large-only {display: table;}
+    table.small-only {display: none;}
+
+}
+
+/* ======================================================= */
+/*                        MEDIA QUERIES                    */
+/* ======================================================= */
+
+@media all and (min-width: 320px) {
+
+}
+
+@media all and (min-width: 480px) {
+
+}
+
+@media all and (min-width: 600px) {
+
+}
+
+@media all and (min-width: 768px) {
+
+}
+
+@media all and (min-width: 960px) {
+
+}
+
+@media all and (min-width: 1024px) {
+
+}
+
+@media all and (min-width: 1100px) {
+
+}
+
+@media all and (min-width: 1200px) {
+
+}
+
+@media all and (min-width: 1400px) {
+
+}
+
+@media all and (min-width: 1600px) {
+
+}
+
+@media all and (min-width: 1800px) {
+
+}
+
+
+/* Drupal 9 additions */
+div#toolbar-administration {
+    z-index: 9999;
+    position: absolute;
+}
+
+div.admin-menu-local-tasks {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 1000;
+    background: #ffff;
+    padding: 20px 0;
+    border: 2px solid #e4e4e4
+}
+div.admin-menu-local-tasks li {
+    display: inline-block;
+    padding: 0 20px;
+}
+
+details summary {
+    cursor: pointer;
+    text-decoration: underline;
+}
+details summary[aria-expanded="true"] span.summary {
+    background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAHAQMAAAD+nMWQAAAABlBMVEX///8AAABVwtN+AAAAAXRSTlMAQObYZgAAABJJREFUeJxj+MdQw2DBIMAABgAUsAHD3c3BpwAAAABJRU5ErkJggg==');
+    background-position: 5px 65%; /* LTR */
+    background-repeat: no-repeat;
+    padding-left: 15px; /* LTR */
+}
+details summary[aria-expanded="false"] span.summary {
+    background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAHAQMAAAD+nMWQAAAABlBMVEX///8AAABVwtN+AAAAAXRSTlMAQObYZgAAABFJREFUCB1jVmCGQClmEWYOAAZ8AMy3HPLXAAAAAElFTkSuQmCC'); /* LTR */
+    background-position: 5px 50%; /* LTR */
+    background-repeat: no-repeat;
+}
+summary span.summary {
+    color: #999;
+    font-size: 0.9em;
+    margin-left: 0.5em;
+    padding: .5em;
+}
+
+
+/* Form required star icon */
+
+label.form-required::after,
+label.form-required::after,
+.required-mark::after {
+    display: inline-block;
+    width: 0.5rem;
+    height: 0.5rem;
+    margin-right: 0.3em;
+    margin-left: 0.3em;
+    content: "";
+    vertical-align: text-top;
+    /* Use a background image to prevent screen readers from announcing the text. */
+    background-image: url("data:image/svg+xml,%3Csvg height='16' width='16' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m0 7.562 1.114-3.438c2.565.906 4.43 1.688 5.59 2.35-.306-2.921-.467-4.93-.484-6.027h3.511c-.05 1.597-.234 3.6-.558 6.003 1.664-.838 3.566-1.613 5.714-2.325l1.113 3.437c-2.05.678-4.06 1.131-6.028 1.356.984.856 2.372 2.381 4.166 4.575l-2.906 2.059c-.935-1.274-2.041-3.009-3.316-5.206-1.194 2.275-2.244 4.013-3.147 5.206l-2.856-2.059c1.872-2.307 3.211-3.832 4.017-4.575-2.081-.402-4.058-.856-5.93-1.356' fill='%239f9f5f'/%3E%3C/svg%3E%0A");
+    background-repeat: no-repeat;
+    background-size: 0.5rem 0.5rem;
+}
+
+/* Webform file upload field style overrides */
+div.form-managed-file span {
+    font-size: 12px;
+}
+
+/* Fix for RS image styles */
+.rsContent img {
+    width:100%;
+    max-width:100%;
+    height:100%
+}
+
+/* Book now header hover */
+
+.header-book-now a.button:hover {
+    color: #e4e4d3;
+    background: #4c4c2f;
+}
+
+.header-book-now a.button {
+    color: #4c4c2f;
+    background: #e4e4d3;
+}
+

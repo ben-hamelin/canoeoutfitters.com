@@ -1,0 +1,26 @@
+uuid: f30177b1-7325-49b8-8daf-274ce8cdac9c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_image_gallery
+    - node.type.guided_overnight_trips
+    - taxonomy.vocabulary.vocabulary_5
+id: node.guided_overnight_trips.field_image_gallery
+field_name: field_image_gallery
+entity_type: node
+bundle: guided_overnight_trips
+label: 'Image Gallery'
+description: 'Optional gallery for this trip'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      vocabulary_5: vocabulary_5
+    sort:
+      field: _none
+field_type: entity_reference

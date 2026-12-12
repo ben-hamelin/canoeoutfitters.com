@@ -1,0 +1,9 @@
+uuid: c5527e4e-c9f0-4165-9f98-2ddc64a313f5
+langcode: en
+status: true
+dependencies: {  }
+name: 'Boat Inventory Category'
+vid: vocabulary_15
+description: null
+weight: 0
+new_revision: false

@@ -1,0 +1,58 @@
+uuid: c7cc3060-a955-407d-a484-8872c7222a0b
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.product.body
+    - field.field.node.product.field_image_cache
+    - field.field.node.product.field_legacy_nid
+    - field.field.node.product.field_options
+    - field.field.node.product.field_price
+    - field.field.node.product.field_product_category
+    - field.field.node.product.field_product_map
+    - field.field.node.product.field_trip_teaser
+    - node.type.product
+  module:
+    - image
+    - text
+    - user
+id: node.product.teaser
+targetEntityType: node
+bundle: product
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_image_cache:
+    type: image_url
+    label: hidden
+    settings:
+      image_style: 600x400
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_trip_teaser:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_legacy_nid: true
+  field_options: true
+  field_price: true
+  field_product_category: true
+  field_product_map: true

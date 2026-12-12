@@ -1,0 +1,11 @@
+{% set image_src = content.field_guide_image|render|striptags|remove_comments|trim %}
+
+<div class="guide">
+    <div class="guide-image">
+        <img src="{{ image_src }}" alt="{{ label }}" />
+    </div>
+    <div class="guide-description">
+        <h2>{{ label }}</h2>
+        {{ content.field_staff_description }}
+    </div>
+</div>

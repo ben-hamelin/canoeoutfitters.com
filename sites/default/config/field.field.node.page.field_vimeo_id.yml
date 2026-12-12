@@ -1,0 +1,19 @@
+uuid: 252d29aa-6d6b-467f-93c5-e906f3782bc3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_vimeo_id
+    - node.type.page
+id: node.page.field_vimeo_id
+field_name: field_vimeo_id
+entity_type: node
+bundle: page
+label: 'Vimeo ID'
+description: "Enter a vimeo id here to include the video on this page.<br/>\r\nEG To include the video located at https://vimeo.com/157063427 enter <b>157063427</b> here."
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

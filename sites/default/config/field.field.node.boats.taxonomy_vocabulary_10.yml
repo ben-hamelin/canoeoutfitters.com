@@ -1,0 +1,26 @@
+uuid: 4f4fdc66-870b-4f50-af52-f53cdbb85701
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.taxonomy_vocabulary_10
+    - node.type.boats
+    - taxonomy.vocabulary.vocabulary_10
+id: node.boats.taxonomy_vocabulary_10
+field_name: taxonomy_vocabulary_10
+entity_type: node
+bundle: boats
+label: 'Boat Rentals'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      vocabulary_10: vocabulary_10
+    sort:
+      field: _none
+field_type: entity_reference

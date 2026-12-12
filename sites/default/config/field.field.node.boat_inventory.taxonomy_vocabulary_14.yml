@@ -1,0 +1,26 @@
+uuid: 97a1f3a5-5032-4d07-8f0f-03abd560a442
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.taxonomy_vocabulary_14
+    - node.type.boat_inventory
+    - taxonomy.vocabulary.vocabulary_14
+id: node.boat_inventory.taxonomy_vocabulary_14
+field_name: taxonomy_vocabulary_14
+entity_type: node
+bundle: boat_inventory
+label: 'Boat Material'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      vocabulary_14: vocabulary_14
+    sort:
+      field: _none
+field_type: entity_reference

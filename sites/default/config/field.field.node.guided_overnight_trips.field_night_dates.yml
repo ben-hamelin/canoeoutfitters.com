@@ -1,0 +1,21 @@
+uuid: 4c9efbc3-2cf6-48a8-99f0-a3b6b983cf41
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_night_dates
+    - node.type.guided_overnight_trips
+  module:
+    - datetime_range
+id: node.guided_overnight_trips.field_night_dates
+field_name: field_night_dates
+entity_type: node
+bundle: guided_overnight_trips
+label: Dates
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: daterange

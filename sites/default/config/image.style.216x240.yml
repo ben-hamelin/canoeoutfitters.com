@@ -1,0 +1,15 @@
+uuid: 6a67cb1e-6784-447b-a712-322c6bf2be9a
+langcode: en
+status: true
+dependencies: {  }
+name: 216x240
+label: 216x240
+effects:
+  149bf67a-ae1c-45e7-9a0e-eafc66315001:
+    uuid: 149bf67a-ae1c-45e7-9a0e-eafc66315001
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 216
+      height: 240
+      anchor: center-center

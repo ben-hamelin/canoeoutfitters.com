@@ -1,0 +1,26 @@
+uuid: 8c828f2f-eba1-46b4-9ec4-a21a0b8aa7db
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_show_product_category
+    - node.type.page
+    - taxonomy.vocabulary.product_categories
+id: node.page.field_show_product_category
+field_name: field_show_product_category
+entity_type: node
+bundle: page
+label: 'Show Product Category'
+description: 'To output a list of products on this page select a product category here.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      product_categories: product_categories
+    sort:
+      field: _none
+field_type: entity_reference

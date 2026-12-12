@@ -1,0 +1,9 @@
+uuid: d2837f00-2f48-4322-a325-14f33e4e0a1d
+langcode: en
+status: true
+dependencies: {  }
+name: 'Photo Galleries'
+vid: vocabulary_5
+description: null
+weight: 0
+new_revision: false

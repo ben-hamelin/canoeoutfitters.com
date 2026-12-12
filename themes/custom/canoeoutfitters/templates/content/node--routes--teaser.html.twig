@@ -1,0 +1,15 @@
+{% set node_url = url|render|striptags|remove_comments|trim %}
+<div class="product-listing">
+    <div class="product-listing-image">
+    {{ content.field_trip_photo }}
+    </div>
+    <div class="product-listing-details">
+        <div class="product-listing-title">
+            <a href="{{ node_url }}">{{ label }}</a>
+        </div>
+        <div class="product-listing-teaser">
+            {{ content.body }}
+        </div>
+        <a class="button" href="{{ node_url }}">VIEW TRIP DETAILS<span class="fa fa-long-arrow-right"></span></a>
+    </div>
+</div>

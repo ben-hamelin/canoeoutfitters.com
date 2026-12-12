@@ -1,0 +1,27 @@
+uuid: 8bb112e0-63a2-4dac-941e-d20b0f80659f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_kml_file
+    - node.type.routes
+  module:
+    - file
+id: node.routes.field_kml_file
+field_name: field_kml_file
+entity_type: node
+bundle: routes
+label: 'KML Route File'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: ''
+  file_extensions: kml
+  max_filesize: 1MB
+  description_field: false
+field_type: file

@@ -1,0 +1,23 @@
+uuid: f7f3731a-f04e-4d93-bee9-bbe43de5cd4b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.guided_overnight_trips
+  module:
+    - text
+id: node.guided_overnight_trips.body
+field_name: body
+entity_type: node
+bundle: guided_overnight_trips
+label: Body
+description: 'Content type to manage all guided trip options, including day, overnight and destination.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+field_type: text_with_summary

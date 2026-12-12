@@ -1,0 +1,26 @@
+uuid: 68abbf56-955a-4828-a118-109a810d45b0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_specific_boat_type
+    - node.type.boats
+    - taxonomy.vocabulary.vocabulary_10
+id: node.boats.field_specific_boat_type
+field_name: field_specific_boat_type
+entity_type: node
+bundle: boats
+label: 'Specific Boat Type'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      vocabulary_10: vocabulary_10
+    sort:
+      field: _none
+field_type: entity_reference

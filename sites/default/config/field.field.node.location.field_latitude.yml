@@ -1,0 +1,26 @@
+uuid: 181dd3ee-26ce-481b-9e8c-5d32e1f40950
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_latitude
+    - node.type.location
+id: node.location.field_latitude
+field_name: field_latitude
+entity_type: node
+bundle: location
+label: Latitude
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: null
+    _error_element: 'default_value_widget][field_latitude][0][value'
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: float

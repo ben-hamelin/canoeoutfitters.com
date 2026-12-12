@@ -1,0 +1,9 @@
+uuid: a419c541-c952-4ae0-8822-63ad876faf68
+langcode: en
+status: true
+dependencies: {  }
+name: 'People Tags'
+vid: people_tags
+description: 'Provides tags for the People content type so that different groups of people can be established, such as guides and staff'
+weight: 0
+new_revision: false

@@ -1,0 +1,25 @@
+uuid: 0ba96280-6b1f-4864-8f2d-f263115c43ad
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_night_cost_complete
+    - node.type.guided_overnight_trips
+id: node.guided_overnight_trips.field_night_cost_complete
+field_name: field_night_cost_complete
+entity_type: node
+bundle: guided_overnight_trips
+label: 'Cost/Person Complete'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  min: 0
+  max: null
+  prefix: $
+  suffix: ''
+field_type: integer

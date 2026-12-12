@@ -1,0 +1,22 @@
+uuid: f15eb297-52d9-4b94-897c-58c344ea0a62
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.guided_overnight_trips
+id: node.guided_overnight_trips.promote
+field_name: promote
+entity_type: node
+bundle: guided_overnight_trips
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

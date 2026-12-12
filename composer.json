@@ -1,0 +1,113 @@
+{
+    "name": "pantheon-upstreams/drupal-composer-managed",
+    "description": "Install Drupal 9 with Composer on Pantheon.",
+    "type": "project",
+    "license": "MIT",
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://packages.drupal.org/8"
+        }
+    ],
+    "require": {
+        "composer/installers": "^1.9",
+        "drupal/core-composer-scaffold": "^11",
+        "drupal/core-recommended": "^11",
+        "pantheon-systems/drupal-integrations": "^9",
+        "cweagans/composer-patches": "^1.7",
+        "drush/drush": "^13.0",
+        "drupal/pathauto": "^1.11",
+        "drupal/metatag": "^2.1",
+        "drupal/webform": "^6.3@beta",
+        "drupal/config_ignore": "^3.0@beta",
+        "drupal/admin_toolbar": "^3.4",
+        "drupal/twig_tweak": "^3.2",
+        "drupal/viewsreference": "^2.0@beta",
+        "drupal/sitemap": "^2.0@beta",
+        "drupal/menu_position": "^1.0@beta",
+        "drupal/recaptcha": "^3.1",
+        "drupal/field_group": "^4.0",
+        "drupal/allowed_formats": "^3.0",
+        "drupal/rabbit_hole": "^1.0@beta",
+        "drupal/draggableviews": "^2.1",
+        "drupal/redirect": "^1.8",
+        "drupal/upgrade_status": "^4.0",
+        "drupal/core-project-message": "^11",
+        "mglaman/composer-drupal-lenient": "^1.0",
+        "drupal/mysql57": "*",
+        "drupal/smtp": "^1.4",
+        "drupal/mailgun": "^2.1"
+    },
+    "conflict": {
+        "drupal/drupal": "*"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "extra": {
+        "drupal-scaffold": {
+            "locations": {
+                "web-root": "."
+            },
+            "allowed-packages": ["pantheon-systems/drupal-integrations"],
+            "file-mapping": {
+                "[project-root]/.editorconfig": false,
+                "[project-root]/pantheon.upstream.yml": false,
+                "[project-root]/.gitattributes": false
+            }
+        },
+        "installer-paths": {
+            "core": ["type:drupal-core"],
+            "libraries/{$name}": ["type:drupal-library"],
+            "modules/contrib/{$name}": ["type:drupal-module"],
+            "profiles/contrib/{$name}": ["type:drupal-profile"],
+            "themes/contrib/{$name}": ["type:drupal-theme"],
+            "drush/Commands/contrib/{$name}": ["type:drupal-drush"],
+            "modules/custom/{$name}": ["type:drupal-custom-module"],
+            "profiles/custom/{$name}": ["type:drupal-custom-profile"],
+            "themes/custom/{$name}": ["type:drupal-custom-theme"],
+            "private/scripts/quicksilver/{$name}/": ["type:quicksilver-script"]
+        },
+        "composer-exit-on-patch-failure": true,
+        "patchLevel": {
+            "drupal/core": "-p2"
+        },
+        "patches": {
+            "drupal/core": {
+                "3264843 - Add support for negating node type(content type) condition for block visibility": "https://www.drupal.org/files/issues/2024-02-13/drupal-3264843-22.patch"
+            },
+            "drupal/filefield_sources": {
+                "3192993 - Missing bundle entity when running d7_field_instance": "https://www.drupal.org/files/issues/2024-01-09/3336268-6-filefield_sources-drupal-10-compatibility.patch"
+            }
+        },
+        "enable-patching": true,
+        "drupal-lenient": {
+            "allowed-list": ["drupal/filefield_sources"]
+        }
+    },
+    "scripts": {
+        "pre-update-cmd": ["DrupalComposerManaged\\ComposerScripts::preUpdate"],
+        "post-update-cmd": ["DrupalComposerManaged\\ComposerScripts::postUpdate"]
+    },
+    "config": {
+        "preferred-install": "dist",
+        "sort-packages": false,
+        "platform": {
+            "php": "8.3.0"
+        },
+        "allow-plugins": {
+            "composer/installers": true,
+            "cweagans/composer-patches": true,
+            "drupal/core-composer-scaffold": true,
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "phpstan/extension-installer": true,
+            "drupal/core-project-message": true,
+            "mglaman/composer-drupal-lenient": true,
+            "php-http/discovery": true,
+            "tbachert/spi": true,
+            "symfony/runtime": true
+        }
+    },
+    "require-dev": {
+        "drupal/core-dev": "^11"
+    }
+}

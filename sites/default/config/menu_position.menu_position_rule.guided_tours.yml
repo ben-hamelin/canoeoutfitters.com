@@ -1,0 +1,21 @@
+uuid: e59953a4-3e6a-42f8-8f9a-f8130b3a8612
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: guided_tours
+label: 'Guided Tours'
+menu_name: main
+parent: 'menu_link_content:6b0bab93-e43d-49f3-b9ce-91ce8dd99224'
+menu_link: 'menu_position_link:guided_tours'
+enabled: true
+weight: null
+conditions:
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      guided_overnight_trips: guided_overnight_trips

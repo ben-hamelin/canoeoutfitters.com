@@ -1,0 +1,44 @@
+uuid: 5c53ea2f-1d1d-4be1-970e-d40782386865
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.paddle_sports_press.body
+    - field.field.node.paddle_sports_press.field_contact_hero
+    - field.field.node.paddle_sports_press.field_contact_title
+    - field.field.node.paddle_sports_press.field_gallery_hero
+    - field.field.node.paddle_sports_press.field_gallery_title
+    - field.field.node.paddle_sports_press.field_hero_text
+    - field.field.node.paddle_sports_press.field_maps_hero
+    - field.field.node.paddle_sports_press.field_maps_title
+    - node.type.paddle_sports_press
+  module:
+    - text
+    - user
+id: node.paddle_sports_press.teaser
+targetEntityType: node
+bundle: paddle_sports_press
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_contact_hero: true
+  field_contact_title: true
+  field_gallery_hero: true
+  field_gallery_title: true
+  field_hero_text: true
+  field_maps_hero: true
+  field_maps_title: true

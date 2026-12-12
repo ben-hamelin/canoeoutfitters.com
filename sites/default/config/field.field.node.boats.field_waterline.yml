@@ -1,0 +1,22 @@
+uuid: 157a062b-3399-4cc0-b359-af7f8c64a382
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_waterline
+    - node.type.boats
+id: node.boats.field_waterline
+field_name: field_waterline
+entity_type: node
+bundle: boats
+label: 'Width Max. / 4" Waterline'
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: ''
+    _error_element: 'default_value_widget][field_waterline][0][value'
+default_value_callback: ''
+settings: {  }
+field_type: string

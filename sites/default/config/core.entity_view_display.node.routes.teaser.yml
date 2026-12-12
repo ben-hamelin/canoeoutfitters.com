@@ -1,0 +1,60 @@
+uuid: b054a343-ecdd-4393-8f33-c967df8a6933
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.routes.body
+    - field.field.node.routes.field_image_gallery
+    - field.field.node.routes.field_kml_file
+    - field.field.node.routes.field_miles
+    - field.field.node.routes.field_num_days
+    - field.field.node.routes.field_num_portages
+    - field.field.node.routes.field_select_image_gallery
+    - field.field.node.routes.field_trip_photo
+    - field.field.node.routes.taxonomy_vocabulary_16
+    - field.field.node.routes.taxonomy_vocabulary_8
+    - image.style.600x400
+    - node.type.routes
+  module:
+    - image
+    - text
+    - user
+id: node.routes.teaser
+targetEntityType: node
+bundle: routes
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 300
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_trip_photo:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: 600x400
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_image_gallery: true
+  field_kml_file: true
+  field_miles: true
+  field_num_days: true
+  field_num_portages: true
+  field_select_image_gallery: true
+  taxonomy_vocabulary_16: true
+  taxonomy_vocabulary_8: true

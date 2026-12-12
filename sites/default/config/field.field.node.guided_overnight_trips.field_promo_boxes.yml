@@ -1,0 +1,27 @@
+uuid: bb4b7641-1d38-4376-a3e4-e26633fc0db2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_promo_boxes
+    - node.type.guided_overnight_trips
+    - node.type.promo_box
+id: node.guided_overnight_trips.field_promo_boxes
+field_name: field_promo_boxes
+entity_type: node
+bundle: guided_overnight_trips
+label: 'Promo Boxes'
+description: "Select and order the Promo Boxes you want to include on this page.<br/>\r\nPromoboxes moved to the right hand side will be displayed.<br/>\r\nYou must select exactly three Promo Boxes or none at all."
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      promo_box: promo_box
+    sort:
+      field: _none
+      direction: ASC
+field_type: entity_reference

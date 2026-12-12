@@ -1,0 +1,14 @@
+uuid: 8b261230-8c43-4515-a4e6-7a8246198c4f
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.form_admin
+  module:
+    - user
+id: user_remove_role_action.form_admin
+label: 'Remove the Form Admin role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: form_admin

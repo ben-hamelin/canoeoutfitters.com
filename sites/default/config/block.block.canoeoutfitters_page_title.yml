@@ -1,0 +1,43 @@
+uuid: 980e164a-2b5f-4f96-9dc7-fa7d1905f3f2
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+  theme:
+    - canoeoutfitters
+_core:
+  default_config_hash: 6aOgWsNTXjqrDm98TXSAjP6qd2nCijD1xw45MrnbK-Y
+id: canoeoutfitters_page_title
+theme: canoeoutfitters
+region: content
+weight: -5
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility:
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: true
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      boats: boats
+      boat_inventory: boat_inventory
+      gear_rentals: gear_rentals
+      guide: guide
+      guided_overnight_trips: guided_overnight_trips
+      home_page: home_page
+      location: location
+      outfitting_packages: outfitting_packages
+      page: page
+      photo: photo
+      product: product
+      promo_box: promo_box
+      routes: routes
+      sidebar_block: sidebar_block
+      webform: webform

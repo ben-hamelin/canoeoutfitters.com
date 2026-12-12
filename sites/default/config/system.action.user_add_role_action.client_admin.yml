@@ -1,0 +1,14 @@
+uuid: 5b219638-4c31-49a1-95d3-ac9853a3a9e1
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.client_admin
+  module:
+    - user
+id: user_add_role_action.client_admin
+label: 'Add the client_admin role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: client_admin

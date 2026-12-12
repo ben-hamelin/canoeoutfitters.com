@@ -1,0 +1,21 @@
+uuid: 6a7b1f29-76a3-43de-a176-00ebd31d2eb4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_gallery_hero
+    - node.type.paddle_sports_press
+  module:
+    - text
+id: node.paddle_sports_press.field_gallery_hero
+field_name: field_gallery_hero
+entity_type: node
+bundle: paddle_sports_press
+label: 'Gallery Hero'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

@@ -1,0 +1,110 @@
+/*
+Website Name: St. Regis Canoe Outfitters
+Description: A responsive website framework, agile and progressively enhanced
+Version: 2.0
+Author: Adworkshop
+Author URI: http://www.adworkshop.com
+*/
+
+/* ======================================================= */
+/*              MAINTENANCE/OFFLINE OVERRIDES              */
+/* ======================================================= */
+
+  body.maintenance-page {
+  background: #ece8c9 url('/themes/custom/canoeoutfitters/assets/i/patterns/checkered-pattern-yellow-bg-slice.png') repeat scroll left top;
+  }
+
+  .messages, 
+  .messages--status, 
+  .messages--warning, 
+  .messages--error {
+  word-wrap: break-word;
+  }
+
+/* ======================================================= */
+/*                     GENERAL PAGE CONTENT                */
+/* ======================================================= */   	
+
+  .page-content {
+  text-align: center;	  
+  }  
+
+/* ======================================================= */
+/*                        MEDIA QUERIES                    */
+/* ======================================================= */	
+
+  @media all and (min-width: 320px) {
+
+  }
+
+  @media all and (min-width: 480px) {
+
+  }  
+
+  @media all and (min-width: 600px) {
+
+  }
+
+  @media all and (min-width: 768px) {	
+
+  }
+
+  @media all and (min-width: 960px) {
+
+    /**************************************
+    *
+    * FOOTER
+    *
+    **************************************/
+    /* Footer Left */
+    .footer-left {
+    width: 100%;
+    padding: 0;
+    text-align: center;
+    border-right: none;
+    }  
+
+  }
+
+  @media all and (min-width: 1024px) {
+
+  }
+
+  @media all and (min-width: 1100px) {	  
+
+  }
+
+  @media all and (min-width: 1200px) {
+
+    /**************************************
+    *
+    * HEADER 
+    *
+    **************************************/
+    header.site-header {
+    position: relative;
+    top: auto;
+    left: auto;
+    }
+    /* Header Tagline/Contact */
+    .header-tagline-contact-container {
+    top: 50%;
+    bottom: auto;
+    -webkit-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+    }
+
+  }
+
+  @media all and (min-width: 1400px) {
+
+  }
+
+  @media all and (min-width: 1600px) {
+
+  }
+
+  @media all and (min-width: 1800px) {	
+
+  }

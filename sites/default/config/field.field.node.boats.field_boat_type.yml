@@ -1,0 +1,23 @@
+uuid: 4d001db5-09f3-4807-9600-aa38fa7747c8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_boat_type
+    - node.type.boats
+  module:
+    - options
+id: node.boats.field_boat_type
+field_name: field_boat_type
+entity_type: node
+bundle: boats
+label: 'Boat Type'
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: canoe
+default_value_callback: ''
+settings: {  }
+field_type: list_string

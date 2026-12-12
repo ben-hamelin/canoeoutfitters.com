@@ -1,0 +1,23 @@
+uuid: 2258b754-644b-4f92-9a96-8bf9f003ff5e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.promo_box
+  module:
+    - text
+id: node.promo_box.body
+field_name: body
+entity_type: node
+bundle: promo_box
+label: Body
+description: 'Enter the main text of the promo box.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+field_type: text_with_summary

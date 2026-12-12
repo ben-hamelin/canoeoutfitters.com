@@ -1,0 +1,26 @@
+uuid: b1dafdb0-e31f-4e8e-9df1-45cc01086ee8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.taxonomy_vocabulary_8
+    - node.type.routes
+    - taxonomy.vocabulary.vocabulary_8
+id: node.routes.taxonomy_vocabulary_8
+field_name: taxonomy_vocabulary_8
+entity_type: node
+bundle: routes
+label: 'Route Suggested'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      vocabulary_8: vocabulary_8
+    sort:
+      field: _none
+field_type: entity_reference

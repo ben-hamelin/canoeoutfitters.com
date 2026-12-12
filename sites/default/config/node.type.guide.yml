@@ -1,0 +1,17 @@
+uuid: 3910b429-5e91-4520-bdfd-e251c3e916cc
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: Person
+type: guide
+description: 'Used to manage content for staff and guides.'
+help: null
+new_revision: false
+preview_mode: 1
+display_submitted: false

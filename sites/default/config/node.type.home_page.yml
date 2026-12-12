@@ -1,0 +1,17 @@
+uuid: aff32bef-44da-45f4-97ff-43b4562df9d8
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: 'Home Page'
+type: home_page
+description: 'Manage the front page content'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: true

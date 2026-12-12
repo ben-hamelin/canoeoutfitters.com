@@ -1,0 +1,20 @@
+uuid: eed4ef35-e5cb-459e-a529-c3b082f13211
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+_core:
+  default_config_hash: KuyA4NHPXcmKAjRtwa0vQc2ZcyrUJy6IlS2TAyMNRbc
+name: Page
+type: page
+description: 'Create and display a page of content.'
+help: null
+new_revision: false
+preview_mode: 1
+display_submitted: false

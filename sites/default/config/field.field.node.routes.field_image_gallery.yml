@@ -1,0 +1,26 @@
+uuid: 7d27991f-b11a-4c6d-95b3-1eadd09e2490
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_image_gallery
+    - node.type.routes
+    - taxonomy.vocabulary.vocabulary_5
+id: node.routes.field_image_gallery
+field_name: field_image_gallery
+entity_type: node
+bundle: routes
+label: 'Image Gallery'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      vocabulary_5: vocabulary_5
+    sort:
+      field: _none
+field_type: entity_reference

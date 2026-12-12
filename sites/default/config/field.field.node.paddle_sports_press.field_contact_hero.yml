@@ -1,0 +1,21 @@
+uuid: 47be619d-232a-47a0-853f-0254c53ddfb4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_contact_hero
+    - node.type.paddle_sports_press
+  module:
+    - text
+id: node.paddle_sports_press.field_contact_hero
+field_name: field_contact_hero
+entity_type: node
+bundle: paddle_sports_press
+label: 'Contact Hero'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

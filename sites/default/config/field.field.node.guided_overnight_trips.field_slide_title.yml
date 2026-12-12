@@ -1,0 +1,19 @@
+uuid: b2ecc9e4-00ae-49d6-ac7e-faebab025adf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_slide_title
+    - node.type.guided_overnight_trips
+id: node.guided_overnight_trips.field_slide_title
+field_name: field_slide_title
+entity_type: node
+bundle: guided_overnight_trips
+label: 'Slide Caption Title'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

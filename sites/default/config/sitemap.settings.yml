@@ -1,0 +1,23 @@
+_core:
+  default_config_hash: xu0yG13sSQJcXrOJJqsn44W_hUWAIFHVlphrzxT2ycU
+langcode: en
+page_title: Sitemap
+path: sitemap
+message:
+  value: ''
+  format: plain_text
+plugins:
+  frontpage:
+    base_plugin: frontpage
+    enabled: false
+  'menu:main':
+    base_plugin: menu
+    enabled: true
+    weight: 0
+    settings:
+      title: 'Main menu'
+      show_disabled: false
+      menu_depth: 9
+    id: 'menu:main'
+    provider: sitemap
+include_css: true

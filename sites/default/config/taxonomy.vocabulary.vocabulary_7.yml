@@ -1,0 +1,9 @@
+uuid: 3610b86c-e9f3-47a7-a8b1-901c67fef18f
+langcode: en
+status: true
+dependencies: {  }
+name: 'Store Catalog'
+vid: vocabulary_7
+description: null
+weight: 0
+new_revision: false

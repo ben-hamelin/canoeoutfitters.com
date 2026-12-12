@@ -1,0 +1,22 @@
+uuid: 948bd474-2ac9-4e2d-a673-88e23ad027b7
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.paddle_sports_press
+id: node.paddle_sports_press.status
+field_name: status
+entity_type: node
+bundle: paddle_sports_press
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

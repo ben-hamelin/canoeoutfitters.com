@@ -1,0 +1,22 @@
+uuid: 5e873557-0fae-4dc9-bd30-6776ae5ddaba
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - canoeoutfitters
+_core:
+  default_config_hash: erQSEZF2XUjNmgTl0uNRBzmg18ZGXwUcw2FhApoeuHk
+id: canoeoutfitters_content
+theme: canoeoutfitters
+region: content
+weight: -4
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

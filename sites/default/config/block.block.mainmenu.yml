@@ -1,0 +1,25 @@
+uuid: bf25e395-6666-43e2-9716-68c2c03e67da
+langcode: en
+status: false
+dependencies:
+  config:
+    - system.menu.main
+  module:
+    - system
+  theme:
+    - canoeoutfitters
+id: mainmenu
+theme: canoeoutfitters
+region: content
+weight: 0
+provider: null
+plugin: 'system_menu_block:main'
+settings:
+  id: 'system_menu_block:main'
+  label: 'Sidebar menu'
+  label_display: '0'
+  provider: system
+  level: 2
+  depth: null
+  expand_all_items: true
+visibility: {  }

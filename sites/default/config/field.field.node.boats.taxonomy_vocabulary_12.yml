@@ -1,0 +1,26 @@
+uuid: 2dbbd275-4c24-45b0-9fdb-c60790dfc727
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.taxonomy_vocabulary_12
+    - node.type.boats
+    - taxonomy.vocabulary.vocabulary_12
+id: node.boats.taxonomy_vocabulary_12
+field_name: taxonomy_vocabulary_12
+entity_type: node
+bundle: boats
+label: Hull/Trim
+description: 'Required for Kayaks, optional for Canoes'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      vocabulary_12: vocabulary_12
+    sort:
+      field: _none
+field_type: entity_reference

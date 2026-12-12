@@ -1,0 +1,20 @@
+uuid: 8878ca0f-8889-4cc6-81aa-09bfb220c36c
+langcode: und
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+id: node.taxonomy_vocabulary_14
+field_name: taxonomy_vocabulary_14
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

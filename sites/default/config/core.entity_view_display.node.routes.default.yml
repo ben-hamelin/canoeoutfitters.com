@@ -1,0 +1,105 @@
+uuid: 8073cd5e-c384-4db4-bbf6-4a517ec7a2c3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.routes.body
+    - field.field.node.routes.field_image_gallery
+    - field.field.node.routes.field_kml_file
+    - field.field.node.routes.field_miles
+    - field.field.node.routes.field_num_days
+    - field.field.node.routes.field_num_portages
+    - field.field.node.routes.field_select_image_gallery
+    - field.field.node.routes.field_trip_photo
+    - field.field.node.routes.taxonomy_vocabulary_16
+    - field.field.node.routes.taxonomy_vocabulary_8
+    - node.type.routes
+  module:
+    - file
+    - image
+    - text
+    - user
+id: node.routes.default
+targetEntityType: node
+bundle: routes
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_image_gallery:
+    type: entity_reference_entity_id
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_kml_file:
+    type: file_url_plain
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_miles:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_num_days:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_num_portages:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_trip_photo:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  taxonomy_vocabulary_16:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  taxonomy_vocabulary_8:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 9
+    region: content
+hidden:
+  field_select_image_gallery: true

@@ -1,0 +1,21 @@
+uuid: 2cd1c318-5f7c-4e8e-8403-9cb7fce538e0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_view_position
+    - node.type.guide
+  module:
+    - options
+id: node.guide.field_view_position
+field_name: field_view_position
+entity_type: node
+bundle: guide
+label: 'View Position'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_integer

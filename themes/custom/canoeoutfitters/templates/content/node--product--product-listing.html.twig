@@ -1,0 +1,28 @@
+{% set image_src = content.field_image_cache|render|striptags|remove_comments|trim %}
+{% set start_price = content.field_price|render|striptags|remove_comments|trim %}
+
+<div class="product-listing"><div class="product-listing-image">
+        <img src="{{ image_src }}" width="600" height="400" alt="">
+    </div><div class="product-listing-details">
+        <div class="product-listing-title">{{ label }}</div>
+        <div class="product-listing-teaser">
+            {% if start_price %}
+                <p class="product-listing-price"><em>starting at</em> <strong>{{ start_price }}</strong></p>
+            {% endif %}
+            {{ content.field_trip_teaser }}&hellip; <a href="javascript:void(0);" class="product-listing-extended-description-toggle">[VIEW MORE]</a>
+            <div class="product-listing-extended-description">
+                {{ content.body }}
+
+            </div></div>
+        <div class="product-listing-call-to-order">
+
+	<span class="mobile-cta">
+	<a href="tel:5188911838" class="button"><span class="fa fa-phone"></span>Call to Order</a>
+	</span>
+
+            <span class="desktop-cta"><span class="fa fa-phone"></span>Call 518-891-1838 to Order</span>
+        </div>
+
+        <div class="product-listing-hours">
+            <span class="fa fa-clock-o "></span>Hours: <span class="hours">Seven Days a Week 9 am to 5 pm</span>
+        </div></div></div>

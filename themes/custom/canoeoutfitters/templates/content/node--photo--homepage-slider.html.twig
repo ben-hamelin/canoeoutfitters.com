@@ -1,0 +1,18 @@
+{% set image_src = content.field_header_image|render|striptags|remove_comments|trim %}
+{% set button_link = content.field_linkurl|render|striptags|remove_comments|trim %}
+{% set slide_title = content.field_slide_title|render|striptags|remove_comments|trim %}
+<div class="rsContent">
+    <img class="rsImg" data-fullsize-src="{{ image_src }}" src="{{ image_src }}" alt="" />
+    {% if slide_title or button_link %}
+        <div class="featured-slider-caption dark middle left rsCaption rsABlock rsNoDrag" data-move-effect="right">
+            <div class="featured-slider-caption-title">{{ slide_title|raw }}</div>
+            <div class="featured-slider-caption-sep"></div>
+            <div class="featured-slider-caption-teaser">{{ content.field_header_caption }}</div>
+            {% if button_link %}
+                <div class="featured-slider-caption-link"><a href="{{ button_link }}" class="button">
+                        {{ content.field_button_text }}<span class="fa fa-long-arrow-right"></span></a>
+                </div>
+            {% endif %}
+        </div>
+    {% endif %}
+</div> <!-- /.rsContent -->

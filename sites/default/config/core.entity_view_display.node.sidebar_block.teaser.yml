@@ -1,0 +1,36 @@
+uuid: f8857ea0-16d4-4b02-a039-1149bf15e782
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.sidebar_block.body
+    - field.field.node.sidebar_block.field_button_text
+    - field.field.node.sidebar_block.field_linkurl
+    - field.field.node.sidebar_block.field_photo
+    - node.type.sidebar_block
+  module:
+    - text
+    - user
+id: node.sidebar_block.teaser
+targetEntityType: node
+bundle: sidebar_block
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_button_text: true
+  field_linkurl: true
+  field_photo: true

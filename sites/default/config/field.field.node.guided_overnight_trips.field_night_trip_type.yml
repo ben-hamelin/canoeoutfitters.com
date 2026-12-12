@@ -1,0 +1,21 @@
+uuid: 4853f55c-d943-40cb-bf3f-8c70871d3e51
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_night_trip_type
+    - node.type.guided_overnight_trips
+  module:
+    - options
+id: node.guided_overnight_trips.field_night_trip_type
+field_name: field_night_trip_type
+entity_type: node
+bundle: guided_overnight_trips
+label: 'Trip Type'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

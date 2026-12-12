@@ -1,0 +1,13 @@
+uuid: 27a7e0fa-5547-4a38-a726-4632cf10d34d
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: 2B9uF8NL5gutNKSdPRAhhAsDWFZZG1PJOBmx0aBGd_0
+id: node_publish_action
+label: 'Publish post'
+type: node
+plugin: 'entity:publish_action:node'
+configuration: {  }

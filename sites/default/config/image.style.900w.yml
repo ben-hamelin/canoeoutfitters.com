@@ -1,0 +1,15 @@
+uuid: 47b98283-38f3-4ecc-9012-9435a8a27d20
+langcode: en
+status: true
+dependencies: {  }
+name: 900w
+label: 900w
+effects:
+  c3dbf93d-fedb-410a-b523-46a73537f7b3:
+    uuid: c3dbf93d-fedb-410a-b523-46a73537f7b3
+    id: image_scale
+    weight: 1
+    data:
+      width: 900
+      height: null
+      upscale: false

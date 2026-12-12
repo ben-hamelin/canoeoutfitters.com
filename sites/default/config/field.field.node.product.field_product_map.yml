@@ -1,0 +1,23 @@
+uuid: 3c1eee0d-a2fc-49ac-a0b3-403d9f946819
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_product_map
+    - node.type.product
+id: node.product.field_product_map
+field_name: field_product_map
+entity_type: node
+bundle: product
+label: 'Eligible for Discounted Map Shipping'
+description: 'Check this box if item is applicable for $5 shipping on two or less folded maps'
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'Eligible for Discounted Map Shipping'
+  off_label: 'Not Eligible for Discounted Map Shipping'
+field_type: boolean

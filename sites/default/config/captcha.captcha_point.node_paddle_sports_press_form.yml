@@ -1,0 +1,7 @@
+uuid: 56fa214d-5cd1-4236-82c0-58e7cc6e9e63
+langcode: en
+status: false
+dependencies: {  }
+formId: node_paddle_sports_press_form
+captchaType: default
+label: node_paddle_sports_press_form

@@ -1,0 +1,14 @@
+uuid: 3ce3dec6-e6da-4d75-b200-7d14ba3cf978
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.guide
+id: node_type_guide
+entity_type_id: node_type
+entity_id: guide
+action: page_redirect
+allow_override: 0
+redirect: /
+redirect_code: 301
+redirect_fallback_action: access_denied

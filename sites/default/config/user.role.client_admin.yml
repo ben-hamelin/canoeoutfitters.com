@@ -1,0 +1,72 @@
+uuid: e91233d9-59ee-4ec4-aa46-9343c5f307f3
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.1
+    - filter.format.2
+    - filter.format.3
+    - filter.format.7
+    - filter.format.8
+    - filter.format.basic_html
+  module:
+    - captcha
+    - contextual
+    - draggableviews
+    - file
+    - filter
+    - help
+    - metatag
+    - node
+    - path
+    - pathauto
+    - rabbit_hole
+    - redirect
+    - shortcut
+    - system
+    - taxonomy
+    - toolbar
+    - update
+    - webform
+id: client_admin
+label: client_admin
+weight: 0
+is_admin: null
+permissions:
+  - 'access administration pages'
+  - 'access any webform configuration'
+  - 'access content'
+  - 'access content overview'
+  - 'access contextual links'
+  - 'access draggableviews'
+  - 'access files overview'
+  - 'access help pages'
+  - 'access shortcuts'
+  - 'access site in maintenance mode'
+  - 'access site reports'
+  - 'access taxonomy overview'
+  - 'access toolbar'
+  - 'administer menu'
+  - 'administer meta tags'
+  - 'administer nodes'
+  - 'administer redirects'
+  - 'administer taxonomy'
+  - 'administer webform'
+  - 'administer webform overview'
+  - 'create url aliases'
+  - 'customize shortcut links'
+  - 'delete own files'
+  - 'link to any page'
+  - 'notify of path changes'
+  - 'rabbit hole bypass node'
+  - 'rebuild node access permissions'
+  - 'skip CAPTCHA'
+  - 'switch shortcut sets'
+  - 'use text format 1'
+  - 'use text format 2'
+  - 'use text format 3'
+  - 'use text format 7'
+  - 'use text format 8'
+  - 'use text format basic_html'
+  - 'view the administration theme'
+  - 'view update notifications'

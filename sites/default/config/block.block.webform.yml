@@ -1,0 +1,25 @@
+uuid: 099534ee-d6ec-4591-ac5b-af8747fa3f5c
+langcode: en
+status: true
+dependencies:
+  config:
+    - webform.webform.webform_757
+  module:
+    - webform
+  theme:
+    - canoeoutfitters
+id: webform
+theme: canoeoutfitters
+region: footer
+weight: 0
+provider: null
+plugin: webform_block
+settings:
+  id: webform_block
+  label: 'Newsletter Sign-up'
+  label_display: visible
+  provider: webform
+  webform_id: webform_757
+  default_data: ''
+  redirect: false
+visibility: {  }

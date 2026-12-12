@@ -1,0 +1,22 @@
+uuid: dc49b87b-f071-4efe-8ba4-403200a556b6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_num_portages
+    - node.type.routes
+id: node.routes.field_num_portages
+field_name: field_num_portages
+entity_type: node
+bundle: routes
+label: '# Portages'
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: ''
+    _error_element: 'default_value_widget][field_num_portages][0][value'
+default_value_callback: ''
+settings: {  }
+field_type: string

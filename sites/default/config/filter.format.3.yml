@@ -1,0 +1,21 @@
+uuid: cb4bd3f2-8a10-47a6-bfca-8b1d4aa89c2d
+langcode: en
+status: true
+dependencies: {  }
+name: Client
+format: '3'
+weight: -1
+filters:
+  filter_htmlcorrector:
+    id: filter_htmlcorrector
+    provider: filter
+    status: true
+    weight: 10
+    settings: {  }
+  filter_url:
+    id: filter_url
+    provider: filter
+    status: true
+    weight: 0
+    settings:
+      filter_url_length: 72

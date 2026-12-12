@@ -1,0 +1,15 @@
+uuid: d00128de-7eb8-44c3-8846-0adf7c66c0b4
+langcode: en
+status: true
+dependencies: {  }
+name: 736x390
+label: 736x390
+effects:
+  be70d081-46db-4c18-9407-cdd82f76b6eb:
+    uuid: be70d081-46db-4c18-9407-cdd82f76b6eb
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 736
+      height: 390
+      anchor: center-center

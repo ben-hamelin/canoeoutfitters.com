@@ -1,0 +1,22 @@
+uuid: 01beaa74-db1d-4cf0-8209-d1e4f26fd21e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_boat_use
+    - node.type.boats
+id: node.boats.field_boat_use
+field_name: field_boat_use
+entity_type: node
+bundle: boats
+label: Use
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: ''
+    _error_element: 'default_value_widget][field_boat_use][0][value'
+default_value_callback: ''
+settings: {  }
+field_type: string

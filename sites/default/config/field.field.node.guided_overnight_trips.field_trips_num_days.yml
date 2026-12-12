@@ -1,0 +1,21 @@
+uuid: de8d188c-cc22-4bc1-b727-9dab3d8532af
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_trips_num_days
+    - node.type.guided_overnight_trips
+  module:
+    - options
+id: node.guided_overnight_trips.field_trips_num_days
+field_name: field_trips_num_days
+entity_type: node
+bundle: guided_overnight_trips
+label: '# Days'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_integer

@@ -1,0 +1,29 @@
+uuid: f8ce5aa0-9650-4e30-bbe3-a9b337396c28
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_person_groups
+    - node.type.guide
+    - taxonomy.vocabulary.people_tags
+id: node.guide.field_person_groups
+field_name: field_person_groups
+entity_type: node
+bundle: guide
+label: 'Person Groups'
+description: 'Use these tags to identify the type of groups this individual belongs to. These tags will be used to create lists of people on various pages of the site'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      people_tags: people_tags
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

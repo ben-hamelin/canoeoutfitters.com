@@ -1,0 +1,7 @@
+uuid: 192a1b56-a07a-4b6c-8e57-03fac6907d83
+langcode: en
+status: false
+dependencies: {  }
+formId: node_sidebar_block_form
+captchaType: default
+label: node_sidebar_block_form

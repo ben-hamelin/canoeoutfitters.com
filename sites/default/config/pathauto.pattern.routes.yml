@@ -1,0 +1,23 @@
+uuid: 0e6c9227-d8df-4a39-926a-397cd85265e7
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.routes
+  module:
+    - node
+id: routes
+label: Routes
+type: 'canonical_entities:node'
+pattern: '/trip-planning/routes/[node:title]'
+selection_criteria:
+  e3b19055-41ca-4a9c-915a-8ad507f8f094:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      routes: routes
+selection_logic: and
+weight: -5
+relationships: {  }

@@ -1,0 +1,19 @@
+uuid: ebdf84ea-e4f5-4a81-8d83-28a2e06eb37e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_linkurl
+    - node.type.promo_box
+id: node.promo_box.field_linkurl
+field_name: field_linkurl
+entity_type: node
+bundle: promo_box
+label: 'Button Link'
+description: 'Enter a link to place a button in this Promo Box.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

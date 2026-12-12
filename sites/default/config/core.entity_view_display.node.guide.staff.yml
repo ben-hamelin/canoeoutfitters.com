@@ -1,0 +1,52 @@
+uuid: a908ac70-a6c3-44fb-8534-1e409cb874f4
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.staff
+    - field.field.node.guide.body
+    - field.field.node.guide.field_guide_image
+    - field.field.node.guide.field_person_groups
+    - field.field.node.guide.field_staff_description
+    - field.field.node.guide.field_view_position
+    - node.type.guide
+  module:
+    - image
+    - options
+    - text
+    - user
+id: node.guide.staff
+targetEntityType: node
+bundle: guide
+mode: staff
+content:
+  field_guide_image:
+    type: image_url
+    label: hidden
+    settings:
+      image_style: 216x240
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_staff_description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_view_position:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  body: true
+  field_person_groups: true

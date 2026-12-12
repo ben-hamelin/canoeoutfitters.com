@@ -1,0 +1,87 @@
+uuid: 1285da5c-92e0-40cd-b2a5-e4b3b7711df4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.paddle_sports_press.body
+    - field.field.node.paddle_sports_press.field_contact_hero
+    - field.field.node.paddle_sports_press.field_contact_title
+    - field.field.node.paddle_sports_press.field_gallery_hero
+    - field.field.node.paddle_sports_press.field_gallery_title
+    - field.field.node.paddle_sports_press.field_hero_text
+    - field.field.node.paddle_sports_press.field_maps_hero
+    - field.field.node.paddle_sports_press.field_maps_title
+    - node.type.paddle_sports_press
+  module:
+    - text
+    - user
+id: node.paddle_sports_press.default
+targetEntityType: node
+bundle: paddle_sports_press
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_contact_hero:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 108
+    region: content
+  field_contact_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_gallery_hero:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  field_gallery_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_hero_text:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_maps_hero:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_maps_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

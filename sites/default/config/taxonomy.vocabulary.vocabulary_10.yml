@@ -1,0 +1,9 @@
+uuid: 830a0a33-6ca3-4748-aa3d-920a1302e450
+langcode: en
+status: true
+dependencies: {  }
+name: 'Boat Rentals'
+vid: vocabulary_10
+description: null
+weight: 0
+new_revision: false

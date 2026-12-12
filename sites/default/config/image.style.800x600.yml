@@ -1,0 +1,15 @@
+uuid: bb38cbce-0300-4ef6-940a-88f36461308d
+langcode: en
+status: true
+dependencies: {  }
+name: 800x600
+label: 800x600
+effects:
+  38946cbe-f9e6-42ce-9461-ec0fdb12006e:
+    uuid: 38946cbe-f9e6-42ce-9461-ec0fdb12006e
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 800
+      height: 600
+      anchor: center-center

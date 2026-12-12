@@ -1,0 +1,33 @@
+# Composer-managed dependencies and generated Drupal scaffold.
+/vendor/
+/core/
+/modules/contrib/
+/profiles/contrib/
+/themes/contrib/
+
+# Local Drupal settings, services, and uploaded/runtime files.
+sites/*/*settings*.php
+!sites/*/default.settings.php
+sites/*/*services*.yml
+!sites/*/default.services.yml
+/sites/*/files/
+/sites/*/private/
+
+# Local database exports, logs, and host-specific files.
+*.sql
+*.sql.gz
+*.log
+error_log
+**/.DS_Store
+/.well-known/
+/cgi-bin/
+/d7/
+/sites-backup/
+/.htaccess.lock-*
+/.htaccess.phpupgrader.*
+
+# DDEV generated keys and local runtime state.
+/.ddev/traefik/certs/
+/.ddev/traefik/config/
+/.ddev/mutagen/
+/.ddev/.DS_Store

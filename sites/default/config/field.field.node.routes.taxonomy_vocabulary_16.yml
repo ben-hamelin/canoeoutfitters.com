@@ -1,0 +1,26 @@
+uuid: 3a56ab13-8e34-4aa2-89ba-f48d257bb6cc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.taxonomy_vocabulary_16
+    - node.type.routes
+    - taxonomy.vocabulary.vocabulary_16
+id: node.routes.taxonomy_vocabulary_16
+field_name: taxonomy_vocabulary_16
+entity_type: node
+bundle: routes
+label: 'Trip Type'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      vocabulary_16: vocabulary_16
+    sort:
+      field: _none
+field_type: entity_reference

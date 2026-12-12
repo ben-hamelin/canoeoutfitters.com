@@ -1,0 +1,15 @@
+uuid: 00ea7104-c3b6-47d6-b300-63cc661de8e9
+langcode: en
+status: true
+dependencies: {  }
+name: 1800x900
+label: 1800x900
+effects:
+  51e2362a-e5c0-42f8-b69f-4bec92ebc111:
+    uuid: 51e2362a-e5c0-42f8-b69f-4bec92ebc111
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 1800
+      height: 900
+      anchor: center-center

@@ -1,0 +1,19 @@
+uuid: f49eef36-cb43-4d47-8e6e-ee00f54b6adf
+langcode: und
+status: true
+dependencies:
+  module:
+    - node
+    - text
+id: node.field_contact_hero
+field_name: field_contact_hero
+entity_type: node
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,23 @@
+uuid: a740caa5-4350-4c58-883a-aafbbe21f38e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_experience_level
+    - node.type.guided_overnight_trips
+  module:
+    - options
+id: node.guided_overnight_trips.field_experience_level
+field_name: field_experience_level
+entity_type: node
+bundle: guided_overnight_trips
+label: 'Experience Level'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: ''
+default_value_callback: ''
+settings: {  }
+field_type: list_string

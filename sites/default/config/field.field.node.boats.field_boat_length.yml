@@ -1,0 +1,22 @@
+uuid: 14222776-daf6-4b5c-ba1a-9a097863cbdf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_boat_length
+    - node.type.boats
+id: node.boats.field_boat_length
+field_name: field_boat_length
+entity_type: node
+bundle: boats
+label: Length
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: ''
+    _error_element: 'default_value_widget][field_boat_length][0][value'
+default_value_callback: ''
+settings: {  }
+field_type: string

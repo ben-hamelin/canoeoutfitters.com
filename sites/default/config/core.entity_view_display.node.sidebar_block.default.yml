@@ -1,0 +1,60 @@
+uuid: 0d453637-697d-48f7-9426-5307c8aa4b17
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.sidebar_block.body
+    - field.field.node.sidebar_block.field_button_text
+    - field.field.node.sidebar_block.field_linkurl
+    - field.field.node.sidebar_block.field_photo
+    - image.style.600x400
+    - node.type.sidebar_block
+  module:
+    - image
+    - text
+    - user
+id: node.sidebar_block.default
+targetEntityType: node
+bundle: sidebar_block
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_button_text:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_linkurl:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_photo:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: 600x400
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

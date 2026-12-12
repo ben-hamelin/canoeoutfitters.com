@@ -1,0 +1,19 @@
+uuid: 0ad007c4-42fa-4422-bd42-8e149e2006c3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_youtube_id
+    - node.type.page
+id: node.page.field_youtube_id
+field_name: field_youtube_id
+entity_type: node
+bundle: page
+label: 'Youtube ID'
+description: "Enter a Youtube Id to include that video on this page.<br/>\r\nA \"Youtube Id\" is the last part of the link to the video. <br/>\r\nIE the video at www.youtube.com/watch?v=<b>0pC3pK2OEGc</b> has an Id of <b>0pC3pK2OEGc</b>"
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

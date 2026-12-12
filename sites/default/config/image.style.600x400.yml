@@ -1,0 +1,15 @@
+uuid: c3db145c-996b-41ce-898e-9fdcbb762f5b
+langcode: en
+status: true
+dependencies: {  }
+name: 600x400
+label: 600x400
+effects:
+  a652c095-cb40-4d8d-8704-b6b09aa78802:
+    uuid: a652c095-cb40-4d8d-8704-b6b09aa78802
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 600
+      height: 400
+      anchor: center-center

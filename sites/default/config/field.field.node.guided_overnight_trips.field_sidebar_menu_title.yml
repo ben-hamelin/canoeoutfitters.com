@@ -1,0 +1,19 @@
+uuid: 17ff977c-9ae1-45e3-b39f-19828bc1d182
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sidebar_menu_title
+    - node.type.guided_overnight_trips
+id: node.guided_overnight_trips.field_sidebar_menu_title
+field_name: field_sidebar_menu_title
+entity_type: node
+bundle: guided_overnight_trips
+label: 'Sidebar Menu Title'
+description: 'Enter text to be displayed over the sidebar menu.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

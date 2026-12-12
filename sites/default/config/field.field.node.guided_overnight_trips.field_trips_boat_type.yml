@@ -1,0 +1,23 @@
+uuid: 3e194efc-9a3f-4686-a3a8-e043ea84d0eb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_trips_boat_type
+    - node.type.guided_overnight_trips
+  module:
+    - options
+id: node.guided_overnight_trips.field_trips_boat_type
+field_name: field_trips_boat_type
+entity_type: node
+bundle: guided_overnight_trips
+label: 'Boat Type'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: ''
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,23 @@
+uuid: 51fec717-d7e8-4103-8569-c47868573ec1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_show_caption
+    - node.type.page
+id: node.page.field_show_caption
+field_name: field_show_caption
+entity_type: node
+bundle: page
+label: 'Show Caption on Header Image'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'Show Caption Text on Header Image'
+  off_label: "Don't Show"
+field_type: boolean

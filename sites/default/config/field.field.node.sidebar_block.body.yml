@@ -1,0 +1,23 @@
+uuid: 4466c6cf-4275-4781-926b-0675cee71183
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.sidebar_block
+  module:
+    - text
+id: node.sidebar_block.body
+field_name: body
+entity_type: node
+bundle: sidebar_block
+label: Body
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+field_type: text_with_summary

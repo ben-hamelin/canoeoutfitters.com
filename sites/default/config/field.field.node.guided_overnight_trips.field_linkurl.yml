@@ -1,0 +1,19 @@
+uuid: 5cfdc669-514b-46bb-9981-ab457afee9d5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_linkurl
+    - node.type.guided_overnight_trips
+id: node.guided_overnight_trips.field_linkurl
+field_name: field_linkurl
+entity_type: node
+bundle: guided_overnight_trips
+label: 'Button URL'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

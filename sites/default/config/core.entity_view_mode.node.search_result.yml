@@ -1,0 +1,13 @@
+uuid: 532e0098-ecef-4ca8-b592-c4d10ea1080b
+langcode: en
+status: false
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: 6GCOQ-jP2RbdbHA5YWQ6bT8CfGbqrBYKOSC_XY4E3ZM
+id: node.search_result
+label: 'Search result'
+description: ''
+targetEntityType: node
+cache: true

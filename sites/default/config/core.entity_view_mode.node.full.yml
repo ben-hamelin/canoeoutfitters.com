@@ -1,0 +1,11 @@
+uuid: f07ddcaf-ef9c-4013-ab51-8b522b033065
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.full
+label: Full
+description: ''
+targetEntityType: node
+cache: true

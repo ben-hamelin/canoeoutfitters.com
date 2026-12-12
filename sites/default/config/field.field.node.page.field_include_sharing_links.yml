@@ -1,0 +1,23 @@
+uuid: edbb6428-e319-4c6f-97fc-f469a9db214c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_include_sharing_links
+    - node.type.page
+id: node.page.field_include_sharing_links
+field_name: field_include_sharing_links
+entity_type: node
+bundle: page
+label: 'Exclude Sharing Links'
+description: 'Check this box to exclude "Add This" social sharing links from the page.'
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: ''
+  off_label: ''
+field_type: boolean

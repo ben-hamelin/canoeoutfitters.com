@@ -1,0 +1,22 @@
+uuid: e48ec303-4bb5-4c7b-812d-7a552b039476
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.boat_inventory
+id: node.boat_inventory.promote
+field_name: promote
+entity_type: node
+bundle: boat_inventory
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

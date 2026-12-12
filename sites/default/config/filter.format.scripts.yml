@@ -1,0 +1,8 @@
+uuid: c6fee823-36b4-42ea-af60-9e3f5db2432b
+langcode: en
+status: true
+dependencies: {  }
+name: scripts
+format: scripts
+weight: 0
+filters: {  }

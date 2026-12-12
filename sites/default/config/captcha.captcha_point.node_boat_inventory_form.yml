@@ -1,0 +1,7 @@
+uuid: c804580b-c8e3-48e4-b02c-c89073d74a95
+langcode: en
+status: false
+dependencies: {  }
+formId: node_boat_inventory_form
+captchaType: default
+label: node_boat_inventory_form

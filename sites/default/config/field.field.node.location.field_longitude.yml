@@ -1,0 +1,26 @@
+uuid: 23bf84e4-dc8f-49fd-b5ac-409f017941ea
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_longitude
+    - node.type.location
+id: node.location.field_longitude
+field_name: field_longitude
+entity_type: node
+bundle: location
+label: Longitude
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: null
+    _error_element: 'default_value_widget][field_longitude][0][value'
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: float

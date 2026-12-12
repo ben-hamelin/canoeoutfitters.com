@@ -1,0 +1,19 @@
+uuid: 7b5c41dc-cf62-43e9-9211-a99cb1d6bf23
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_gallery_title
+    - node.type.paddle_sports_press
+id: node.paddle_sports_press.field_gallery_title
+field_name: field_gallery_title
+entity_type: node
+bundle: paddle_sports_press
+label: 'Gallery Title'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,19 @@
+uuid: f0fa8fa2-2c1d-413b-9683-6d7fb42df752
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_button_text
+    - node.type.sidebar_block
+id: node.sidebar_block.field_button_text
+field_name: field_button_text
+entity_type: node
+bundle: sidebar_block
+label: 'Button Text'
+description: "By default the button text will be \"Learn More\" if a button link is entered.<br/>\r\nTo override this enter text here."
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

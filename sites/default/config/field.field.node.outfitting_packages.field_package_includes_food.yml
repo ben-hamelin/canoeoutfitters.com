@@ -1,0 +1,23 @@
+uuid: 5eddc49e-2d01-467c-bfc9-1ba1ff4cf23f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_package_includes_food
+    - node.type.outfitting_packages
+id: node.outfitting_packages.field_package_includes_food
+field_name: field_package_includes_food
+entity_type: node
+bundle: outfitting_packages
+label: 'Includes Food'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'Includes Food'
+  off_label: 'Does not include food'
+field_type: boolean

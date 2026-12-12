@@ -1,0 +1,230 @@
+{# Ensure meta tags output #}
+{% set cache_bust = content|render %}
+
+{{ attach_library('canoeoutfitters/paddlesports-css') }}
+
+<!-- Header -->
+<header role="banner" class="site-header clearfix">
+
+    <div class="global-width clearfix">
+
+        <!-- Header Logo -->
+        <div class="header-logo">
+           <a href="/paddlesports-press"><img class="paddlesports-press-logo" src="/themes/custom/canoeoutfitters/assets/i/logos/paddlesports-press-logo.svg" alt="Paddlesports Press" /></a>
+        </div>
+
+        <!--Mobile Btn Set-->
+        <div class="mobileBtnWrapper">
+            <a href="#menu" class="mainMenuToggle fa fa-th-list"></a>
+        </div>
+        <!--END Mobile Btn Set-->
+
+        <!--Main Navigation-->
+        <nav id="mainMenu" role="navigation" class="menuContainer">
+            <ul class="adwMenu">
+                <li class="tierMenu empty">
+                    <a href="javascript:void(0);" onclick="jQuery('html, body').stop(true).animate({ scrollTop: jQuery('.section-panel.about-us').offset().top - 206 }, 800);"><span class="fa fa-compass"></span>About Us</a>
+                </li>
+                <li class="tierMenu empty">
+                    <a href="javascript:void(0);" onclick="jQuery('html, body').stop(true).animate({ scrollTop: jQuery('.section-panel.products').offset().top - 206 }, 800);"><span class="fa fa-map"></span>Maps &amp; Guidebooks</a>
+                </li>
+                <li class="tierMenu empty">
+                    <a href="javascript:void(0);" onclick="jQuery('html, body').stop(true).animate({ scrollTop: jQuery('.section-panel.image-gallery').offset().top - 206 }, 800);"><span class="fa fa-picture-o"></span>Image Gallery</a>
+                </li>
+                <li class="tierMenu empty last">
+                    <a href="javascript:void(0);" onclick="jQuery('html, body').stop(true).animate({ scrollTop: jQuery('.section-panel.contact-us').offset().top - 206 }, 800);"><span class="fa fa-map-marker"></span>Our Maps</a>
+                </li>
+            </ul>
+        </nav>
+        <!--END Main Navigation-->
+
+        <!-- Header Tagline/Contact -->
+        <div class="header-tagline-contact-container">
+            <div class="header-tagline">Maps built to build confidence.</div>
+            <div class="header-phone"><span class="fa fa-phone"></span>518-891-1838</div>
+            <div class="header-email"><span class="fa fa-envelope"></span><a href="mailto:info@canoeoutfitters.com">info@canoeoutfitters.com</a></div>
+        </div>
+        <!-- END Header Tagline/Contact -->
+
+    </div> <!-- /.global-width.clearfix -->
+
+</header> <!-- /header.site-header.clearfix -->
+
+
+<!--///////////////////////////////////////////////// CONTENT BREAK ////////////////////////////////////////////////////////-->
+
+
+<!-- Section Panel - About Us -->
+<div class="section-panel about-us clearfix">
+
+    <div class="global-width clearfix">
+
+        <!-- Section Panel Title/Summary -->
+        <div class="section-panel-title">{{ label }}</div>
+        <div class="section-panel-summary-sep"></div>
+        <div class="section-panel-summary">{{ content.field_hero_text }}</div>
+
+    </div> <!-- /.global-width.clearfix -->
+
+</div> <!-- /.section-panel.about-us.clearfix -->
+
+
+<!--///////////////////////////////////////////////// CONTENT BREAK ////////////////////////////////////////////////////////-->
+
+
+<!-- Section Header Image -->
+<div class="section-header-image center-aligned clearfix" style="background-image: url('/themes/custom/canoeoutfitters/img/paddlesports-press-featured-slide-1.jpg'); height: 252px;"></div>
+
+
+<!--///////////////////////////////////////////////// CONTENT BREAK ////////////////////////////////////////////////////////-->
+
+
+<!-- Section Panel - Products -->
+<div class="section-panel products clearfix">
+
+    <div class="global-width slide-bottom clearfix">
+
+        <!-- Section Panel Title/Summary -->
+        <div class="section-panel-title"><span class="fa fa-map"></span>{{ content.field_maps_title }}</div>
+        <div class="section-panel-summary-sep"></div>
+        <div class="section-panel-summary">{{ content.field_maps_hero }}</div>
+
+        <!-- Paddlesports Press Products -->
+        <div class="paddlesports-press-products-grid clearfix">
+            {{ drupal_view('product_categories', 'block_2') }}
+        </div> <!-- /.paddlesports-press-products-grid.clearfix -->
+
+    </div> <!-- /.global-width.slide-bottom.clearfix -->
+
+</div> <!-- /.section-panel.products.clearfix -->
+
+
+<!--///////////////////////////////////////////////// CONTENT BREAK ////////////////////////////////////////////////////////-->
+
+
+<!-- Section Header Image -->
+<div class="section-header-image top-aligned clearfix" style="background-image: url('/themes/custom/canoeoutfitters/img/paddlesports-press-featured-slide-2.jpg'); height: 252px;"></div>
+
+
+<!--///////////////////////////////////////////////// CONTENT BREAK ////////////////////////////////////////////////////////-->
+
+
+<!-- Section Panel - Image Gallery -->
+<div class="section-panel image-gallery clearfix">
+
+    <div class="global-width slide-bottom clearfix">
+
+        <!-- Section Panel Title/Summary -->
+        <div class="section-panel-title"><span class="fa fa-picture-o"></span>{{ content.field_gallery_title }}</div>
+        <div class="section-panel-summary-sep"></div>
+        <div class="section-panel-summary">{{ content.field_gallery_hero }}</div>
+
+        <!-- Subpage Image Gallery -->
+        <div class="subpage-image-gallery-container">
+            <div class="subpage-image-gallery-sep"></div>
+            <div class="subpage-image-gallery">
+
+                {{ drupal_view('photo_galleries', 'block_1', 216) }}
+
+            </div> <!-- /.subpage-image-gallery -->
+        </div> <!-- /.subpage-image-gallery-container -->
+
+    </div> <!-- /.global-width.slide-bottom.clearfix -->
+
+</div> <!-- /.section-panel.image-gallery.clearfix -->
+
+
+<!--///////////////////////////////////////////////// CONTENT BREAK ////////////////////////////////////////////////////////-->
+
+
+<!-- Section Header Image -->
+<div class="section-header-image top-aligned clearfix" style="background-image: url('/themes/custom/canoeoutfitters/img/paddlesports-press-featured-slide-3.jpg'); height: 252px;"></div>
+
+
+<!--///////////////////////////////////////////////// CONTENT BREAK ////////////////////////////////////////////////////////-->
+
+
+<!-- Section Panel - Contact Us -->
+<div class="section-panel contact-us clearfix">
+
+    <div class="global-width slide-bottom clearfix">
+
+        <!-- Section Panel Title/Summary -->
+        <div class="section-panel-title"><span class="fa fa-map-marker"></span>{{ content.field_contact_title }}</div>
+        <div class="section-panel-summary-sep"></div>
+        <div class="section-panel-summary">{{ content.field_contact_hero }}</div>
+
+    </div> <!-- /.global-width.slide-bottom.clearfix -->
+
+</div> <!-- /.section-panel.contact-us.clearfix -->
+
+
+<!--///////////////////////////////////////////////// CONTENT BREAK ////////////////////////////////////////////////////////-->
+
+
+<!-- Section Map -->
+<div class="section-map-container clearfix">
+
+    <div id="section-map" style="position: absolute; width: 100%; height: 100%; overflow: hidden;"></div>
+    <script>
+        function google_maps_init() {
+            var coords = {lat: 44.327681, lng: -74.132735};
+            var map = new google.maps.Map(document.getElementById('section-map'), {
+                zoom: 10,
+                center: coords,
+                scrollwheel: false,
+            });
+            var marker = new google.maps.Marker({
+                position: coords,
+                map: map
+            });
+
+            canoe_kml_filename = "https://www.canoeoutfitters.com/files/public/kml/Saranac-Lakes.kml";
+            ctaLayer = new google.maps.KmlLayer(canoe_kml_filename);
+            ctaLayer.setMap(map);
+        }
+    </script>
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBc0o7g-MwtiGXhXQ134ryZQk2Cj-gDWJc&callback=google_maps_init&v=3.65"></script>
+
+</div> <!-- /.section-map-container.clearfix -->
+
+
+<!--///////////////////////////////////////////////// CONTENT BREAK ////////////////////////////////////////////////////////-->
+
+
+<!-- Section Footer -->
+<div class="section-footer clearfix">
+
+    <div class="section-footer-inner clearfix">
+
+        <div class="global-width slide-bottom clearfix">
+
+            <!-- Section Footer Info -->
+            <div class="section-footer-info clearfix">
+                <div class="section-footer-copyright">
+                    <div class="section-footer-copyright-title">&copy;{{ 'now' | date('Y') }} Paddlesports Press</div>
+                    <div class="section-footer-copyright-disclaimer">Thanks for your interest in our products and / or your phone order. If you would like to purchase products for resale in your own shop or would like to see our products in your favorite outdoor store please contact us. We look forward to helping you.</div>
+                </div>
+            </div> <!-- /.section-footer-info.clearfix -->
+
+        </div> <!-- /.global-width.slide-bottom.clearfix -->
+
+    </div> <!-- /.section-footer-inner.clearfix -->
+
+</div> <!-- /.section-footer.clearfix -->
+
+
+<!--///////////////////////////////////////////////// CONTENT BREAK ////////////////////////////////////////////////////////-->
+
+<!-- Product Extended Description Toggles -->
+<script type="text/javascript">
+    jQuery("a.paddlesports-press-product-extended-description-toggle").on("click", function(event) {
+        if(jQuery(this).html() == '[VIEW MORE]'){
+            jQuery(this).html('[VIEW LESS]');
+        }
+        else {
+            jQuery(this).html('[VIEW MORE]');
+        }
+        jQuery(this).closest("div").find(".paddlesports-press-product-extended-description").slideToggle(400);
+    });
+</script>

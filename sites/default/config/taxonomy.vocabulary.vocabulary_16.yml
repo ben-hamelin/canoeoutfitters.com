@@ -1,0 +1,9 @@
+uuid: 20b9bb77-3b3f-4414-91c8-9a94a6f31550
+langcode: en
+status: true
+dependencies: {  }
+name: 'Trip Type'
+vid: vocabulary_16
+description: 'length of the trip'
+weight: 0
+new_revision: false

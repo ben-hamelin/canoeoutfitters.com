@@ -1,0 +1,25 @@
+uuid: 38a8ab0f-6df2-4a93-89f1-dc14547281bd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_form_output
+    - node.type.page
+  module:
+    - webform
+id: node.page.field_form_output
+field_name: field_form_output
+entity_type: node
+bundle: page
+label: 'Form Output'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:webform'
+  handler_settings:
+    target_bundles: null
+    auto_create: false
+field_type: webform

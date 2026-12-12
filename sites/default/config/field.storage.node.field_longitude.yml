@@ -1,0 +1,18 @@
+uuid: 537a310e-03ea-453b-a56c-37e37e588e2e
+langcode: und
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_longitude
+field_name: field_longitude
+entity_type: node
+type: float
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

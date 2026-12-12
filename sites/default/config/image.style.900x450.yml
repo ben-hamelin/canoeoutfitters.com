@@ -1,0 +1,15 @@
+uuid: 894f7977-ebc4-4754-9f9b-d42ab6f992f7
+langcode: en
+status: true
+dependencies: {  }
+name: 900x450
+label: 900x450
+effects:
+  f2cd4118-f6dc-4f6f-ab46-3e1ab002baa1:
+    uuid: f2cd4118-f6dc-4f6f-ab46-3e1ab002baa1
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 900
+      height: 450
+      anchor: center-center

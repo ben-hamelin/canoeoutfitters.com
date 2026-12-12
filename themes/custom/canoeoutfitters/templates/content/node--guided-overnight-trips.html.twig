@@ -1,0 +1,130 @@
+{# Ensure meta tags output #}
+{% set cache_bust = content|render %}
+
+{% set button_link = content.field_linkurl|render|striptags|remove_comments|trim %}
+{% set slide_title = content.field_slide_title|render|striptags|remove_comments|trim %}
+
+<!-- Page Title/Hero -->
+<div class="page-title-hero-text-container clearfix">
+
+    <div class="global-width slide-bottom clearfix">
+
+        <!-- Page Title/Hero -->
+        <h1 class="page-title">{{ label }}</h1>
+
+    </div> <!-- /.global-width.slide-bottom.clearfix -->
+
+    <div class="page-title-hero-sep-badge">
+        <div class="slide-bottom">
+            <img class="st-regis-canoe-outfitters-logo-badge-altered" src="/themes/custom/canoeoutfitters/assets/i/logos/st-regis-canoe-outfitters-logo-badge-altered.svg" alt="St. Regis Canoe Outfitters" />
+        </div> <!-- /.slide-bottom -->
+    </div> <!-- /.page-title-hero-sep-badge -->
+
+</div> <!-- /.page-title-hero-text-container.clearfix -->
+
+
+<!--///////////////////////////////////////////////// CONTENT BREAK ////////////////////////////////////////////////////////-->
+
+{% if content.field_trip_photo|render|striptags|remove_comments %}
+<div class="featured-slider-container slide-bottom clearfix">
+    <div id="featured-slider" class="royalSlider heroSlider rsMinW">
+        <div class="rsContent">
+        {{ content.field_trip_photo }}
+
+        {% if slide_title or button_link %}
+            <div class="featured-slider-caption dark right top rsCaption rsABlock rsNoDrag" data-move-effect="right">
+                <div class="featured-slider-caption-title">{{ slide_title }}</div>
+                <div class="featured-slider-caption-sep"></div>
+                <div class="featured-slider-caption-teaser">{{ content.field_header_caption }}</div>
+                {% if button_link %}
+                    <div class="featured-slider-caption-link"><a href="{{ button_link }}" class="button">
+                            {{ content.field_button_text }}<span class="fa fa-long-arrow-right"></span></a>
+                    </div>
+                {% endif %}
+            </div>
+        {% endif %}
+        </div> <!-- /.rsContent -->
+      </div> <!-- /#featured-slider.royalSlider.heroSlider.rsMinW --><!-- Featured Slider Captions -->
+    <div class="featured-slider-caption-container"></div>
+</div> <!-- /.featured-slider-container.slide-bottom.clearfix -->
+{% endif %}
+
+<!--///////////////////////////////////////////////// CONTENT BREAK ////////////////////////////////////////////////////////-->
+
+
+<!-- Content -->
+<div class="content-container clearfix">
+
+    <div class="global-width clearfix">
+
+        <!-- Content Inner -->
+        <div class="content-container-inner">
+
+
+            <!-- Main Column -->
+            <div class="content-main">
+
+
+
+                <a id="main-content"></a>
+                <div class="page-content slide-right">
+
+
+                    <article class="node-863 node node-page view-mode-full clearfix">
+
+
+                        <div class="field field-name-body field-type-text-with-summary field-label-hidden">
+                            <div class="field-items">
+                                <div class="field-item even">
+                                    {{ content.body }}
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </article>
+
+                    <div class="guided-trip-meta-container">
+                        {% if node.field_trips_boat_type.value %}<div class="guided-trip-meta-item"><span class="fa fa-anchor fa-fw"></span><span class="label">Boat Type:</span> {{ content.field_trips_boat_type }}</div>{% endif %}
+                        {% if node.field_experience_level.value %}<div class="guided-trip-meta-item"><span class="fa fa-user fa-fw"></span><span class="label">Experience Level:</span> {{ content.field_experience_level }}</div>{% endif %}
+                        {% if node.field_trip_night_nature.value %}<div class="guided-trip-meta-item"><span class="fa fa-map-signs fa-fw"></span><span class="label">Nature of Trip:</span> {{ content.field_trip_night_nature }}</div>{% endif %}
+                        {% if node.field_night_cost.value %}<div class="guided-trip-meta-item"><span class="fa fa-dollar fa-fw"></span><span class="label">Cost/Person:</span> {{ content.field_night_cost }}</div>{% endif %}
+                        {% if node.field_night_cost_complete.value %}<div class="guided-trip-meta-item"><span class="fa fa-dollar fa-fw"></span><span class="label">Group Rate (4+):</span> {{ content.field_night_cost_complete }}</div>{% endif %}
+                        {% if node.field_night_dates.value %}<div class="guided-trip-meta-item"><span class="fa fa-calendar fa-fw"></span><span class="label">Dates:</span> {{ content.field_night_dates }}</div>{% endif %}
+                        <hr><a href="/guided-trips/guided-day-trips" class="button"><span class="fa fa-long-arrow-left"></span>View All Guided Day Trips</a>
+                    </div>
+
+
+                <div class="addthis-container slide-right"><script type="text/javascript" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5707b7cb02975f9e"></script>
+                    <div class="addthis_native_toolbox"></div></div>
+
+                    {{ drupal_view('photo_galleries', 'block_1', content.field_image_gallery|render|striptags|remove_comments|trim) }}
+
+
+            </div> <!-- /.content-main -->
+
+
+            <!-- Sidebar -->
+            <div class="content-sidebar">
+
+                <!-- Sidebar Block - Subnav -->
+                <div class="sidebar-block subnavigation slide-left">
+                    <div class="subnavigation-section-info">
+                        <div class="subnavigation-section-info-inner">
+                            <div class="subnavigation-section-title">
+                                <span class="font-icon-select-3 font-icon-select-3-e852"></span>{{ content.field_sidebar_menu_title }}</div></div>
+                    </div>
+
+                    <nav id="sidebarMenu" class="menuContainer">
+                        {{ sidebar_nav_block_output }}</nav>
+                </div> <!-- /.sidebar-block.subnavigation.slide-left -->
+
+                {{ content.field_sidebar_blocks }}
+
+            </div> <!-- /.content-sidebar -->
+
+        </div> <!-- /.content-container-inner -->
+
+    </div> <!-- /.global-width.clearfix -->
+
+</div> <!-- /.content-container.clearfix -->

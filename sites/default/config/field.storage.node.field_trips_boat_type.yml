@@ -1,0 +1,33 @@
+uuid: ffb5286e-6cf5-4574-9952-430b727d2e9c
+langcode: und
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_trips_boat_type
+field_name: field_trips_boat_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: canoe
+      label: Canoe
+    -
+      value: kayak
+      label: Kayak
+    -
+      value: 'canoe or kayak'
+      label: 'Canoe or Kayak'
+    -
+      value: double
+      label: 'Double Paddle Solo Canoe'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

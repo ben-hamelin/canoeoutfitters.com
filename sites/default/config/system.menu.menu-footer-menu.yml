@@ -1,0 +1,8 @@
+uuid: 70a2897f-b30d-4463-89ab-f733f8dc6b79
+langcode: en
+status: true
+dependencies: {  }
+id: menu-footer-menu
+label: 'Footer Menu'
+description: 'Menu for the footer of the site'
+locked: false

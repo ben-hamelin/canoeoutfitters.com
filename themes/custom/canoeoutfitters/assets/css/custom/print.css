@@ -1,0 +1,153 @@
+/*
+Website Name: St. Regis Canoe Outfitters
+Description: A responsive website framework, agile and progressively enhanced
+Version: 2.0
+Author: Adworkshop
+Author URI: http://www.adworkshop.com
+*/
+
+/**
+ * @file
+ * Print styling
+ *
+ * We provide some sane print styling for Drupal using Zen's layout method.
+ */
+
+/**
+ * By importing this CSS file as media "all", we allow this print file to be
+ * aggregated with other stylesheets, for improved front-end performance.
+ */
+@media print {
+  
+  /* Underline all links. */
+  a:link,
+  a:visited {
+  text-decoration: underline !important;
+  }
+
+  /* Don't underline header. */
+  a:link.header__site-link,
+  a:visited.header__site-link {
+  text-decoration: none !important;
+  }
+
+  /* Add visible URL after links. */
+  #content a[href]:after {
+  content: " (" attr(href) ")";
+  font-weight: normal;
+  font-size: 16px;
+  }
+
+  /* Only display useful links. */
+  #content a[href^="javascript:"]:after,
+  #content a[href^="#"]:after {
+  content: "";
+  }
+
+  /* Add visible title after abbreviations. */
+  #content abbr[title]:after {
+  content: " (" attr(title) ")";
+  }
+
+  /* Un-float the content. */
+  body,
+  .global-width,
+  .page-title-hero-text-container,
+  .content-container,
+  .content-container-inner,
+  .content-main {
+  float: none !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  }
+
+  /* Turn off any background colors or images. */
+  body,
+  .global-width,
+  .page-title-hero-text-container,
+  .content-container,
+  .content-container-inner,
+  .content-main {
+  color: #000;
+  border: none !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  -moz-box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  box-shadow: none !important;
+  }
+
+  /* Custom Tweaks */
+  * {
+  color: #000 !important;	  
+  }
+
+  .page-title-hero-text-container {
+  margin: 0 0 2em 0 !important;	  
+  }
+
+  h1.page-title {
+  text-align: left;	  
+  }
+
+  .hero-text-sep {
+  text-align: left;	  
+  }
+
+  .hero-text-sep:before {
+  border-color: #999;	  
+  }
+
+  .hero-text {
+  text-align: left;	  
+  }
+
+  body.front .page-content {
+  text-align: left;	  
+  }
+
+  .slide-top,
+  .slide-right,
+  .slide-left,
+  .slide-bottom {
+  position: static !important;	  
+  top: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  left: auto !important; 
+  opacity: 1 !important; 
+  visibility: visible !important;  
+  }
+
+  /* Prevent unwanted elements from printing. */
+  header.site-header,
+  .featured-slider-container,
+  .page-title-hero-sep-badge,
+  .content-sidebar,
+  .subpage-featured-video,
+  .addthis-container,
+  .subpage-image-gallery-container,
+  .featured-promos-container,
+  footer.site-footer,
+  .footer-navigation-container,
+  #toTop,
+  #skip-link,
+  #toolbar,
+  #navigation,
+  .region-sidebar-first,
+  .region-sidebar-second,
+  #footer,
+  .breadcrumb,
+  .tabs,
+  .action-links,
+  .links,
+  .book-navigation,
+  .forum-topic-navigation,
+  .pager,
+  .feed-icons {
+  visibility: hidden;
+  display: none;
+  }
+  
+}

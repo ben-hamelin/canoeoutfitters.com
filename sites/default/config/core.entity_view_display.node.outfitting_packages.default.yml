@@ -1,0 +1,32 @@
+uuid: 2ab669d8-a0c3-4fe0-bc5f-78fdadcff05a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.outfitting_packages.body
+    - field.field.node.outfitting_packages.field_package_includes
+    - field.field.node.outfitting_packages.field_package_includes_food
+    - node.type.outfitting_packages
+  module:
+    - text
+    - user
+id: node.outfitting_packages.default
+targetEntityType: node
+bundle: outfitting_packages
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_package_includes: true
+  field_package_includes_food: true

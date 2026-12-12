@@ -1,0 +1,15 @@
+uuid: c981960c-5747-44f1-b83c-ad5400fc9296
+langcode: en
+status: true
+dependencies: {  }
+name: 'Full HTML'
+format: '2'
+weight: 0
+filters:
+  filter_url:
+    id: filter_url
+    provider: filter
+    status: true
+    weight: 0
+    settings:
+      filter_url_length: 72

@@ -1,0 +1,9 @@
+uuid: c866d5d3-df68-4a9b-9bc3-9e87b2dfd7e1
+langcode: en
+status: true
+dependencies: {  }
+name: Hull/Trim
+vid: vocabulary_12
+description: null
+weight: 0
+new_revision: false

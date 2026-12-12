@@ -1,0 +1,12 @@
+uuid: 3298ae8c-7862-4a5e-85fc-c4e3d521c193
+langcode: en
+status: true
+dependencies: {  }
+id: node__routes
+label: 'Content: Canoe Routes'
+tags:
+  og_image_secure_url: '[node:field_trip_photo:786x390:url]'
+  og_image_url: '[node:field_trip_photo:786x390:url]'
+  og_title: '[node:title]'
+  og_type: '[node:type]'
+  og_url: '[node:url]'

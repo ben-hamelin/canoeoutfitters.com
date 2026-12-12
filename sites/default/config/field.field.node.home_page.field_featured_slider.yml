@@ -1,0 +1,29 @@
+uuid: 5727a224-9b0e-402f-a2c2-fd92524bd1b3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_featured_slider
+    - node.type.home_page
+    - node.type.photo
+id: node.home_page.field_featured_slider
+field_name: field_featured_slider
+entity_type: node
+bundle: home_page
+label: 'Featured Slider'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      photo: photo
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,52 @@
+<?php
+
+declare(strict_types=1);
+
+use Drupal\block\Entity\Block;
+
+/**
+ * @param $variables
+ */
+function canoeoutfitters_preprocess_page(array &$variables): void {
+  if ($variables['is_front']) {
+    // front page special stuff
+  }
+}
+
+/**
+ * @param $variables
+ */
+function canoeoutfitters_preprocess_node(array &$variables): void {
+
+  $block = Block::load('mainmenu');
+  $variables['sidebar_nav_block_output'] = \Drupal::entityTypeManager()
+    ->getViewBuilder('block')
+    ->view($block);
+}
+
+/**
+ * Implements theme_suggestions_page_alter().
+ *
+ * @param $variables
+ */
+function canoeoutfitters_theme_suggestions_page_alter(array &$suggestions, array $variables): void {
+  // Add content type suggestions.
+  if ($node = \Drupal::request()->attributes->get('node')) {
+    array_splice($suggestions, 1, 0, 'page__node__' . $node->getType());
+  }
+}
+
+// Add a preprocess region function for the footer.
+function canoeoutfitters_preprocess_region(array &$variables): void {
+  if ($variables['region'] === 'footer') {
+
+    // Get a value from a specific node based on node id
+  // Floodwood is no longer being shown on site.
+  //$floodwood_node = \Drupal\node\Entity\Node::load(869);
+  //$variables['floodwood_hours'] = $floodwood_node->get('field_hours')->value;
+  
+  
+  $basecamp_node = \Drupal\node\Entity\Node::load(868);
+  $variables['basecamp_hours'] = $basecamp_node->get('field_hours')->value;
+  }
+}

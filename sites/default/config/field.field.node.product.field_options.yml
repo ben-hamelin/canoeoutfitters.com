@@ -1,0 +1,19 @@
+uuid: 12c444d0-a4c5-4dbd-b5ab-48524bf15cee
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_options
+    - node.type.product
+id: node.product.field_options
+field_name: field_options
+entity_type: node
+bundle: product
+label: Options
+description: 'Somewhat of a legacy field carried over from the store.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

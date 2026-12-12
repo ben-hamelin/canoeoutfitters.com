@@ -1,0 +1,22 @@
+<?php
+
+declare(strict_types = 1);
+
+/**
+ * @file module for canoe_misc hooks.
+ */
+
+use Drupal\Core\Form\FormState;
+
+/**
+ * @param array $form
+ * @param string $form_state
+ * @param string $form_id
+ *
+ * @return void
+ */
+function canoe_misc_form_alter(array &$form, FormState $form_state, string $form_id): void {
+  if ($form_id === 'test') {
+    $form['#action'] = \Drupal::service('path.current')->getPath();
+  }
+}

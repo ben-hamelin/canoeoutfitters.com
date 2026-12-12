@@ -1,0 +1,161 @@
+uuid: b8ccf89e-1331-4159-8515-e0cbbabb30d9
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.1
+    - filter.format.2
+    - filter.format.3
+    - filter.format.5
+    - filter.format.7
+    - filter.format.8
+    - filter.format.scripts
+    - node.type.boat_inventory
+    - node.type.boats
+    - node.type.gear_rentals
+    - node.type.guide
+    - node.type.guided_overnight_trips
+    - node.type.location
+    - node.type.outfitting_packages
+    - node.type.page
+    - node.type.photo
+    - node.type.product
+    - node.type.promo_box
+    - node.type.routes
+    - node.type.sidebar_block
+    - node.type.webform
+  module:
+    - block
+    - captcha
+    - draggableviews
+    - filter
+    - image
+    - metatag
+    - node
+    - path
+    - pathauto
+    - recaptcha
+    - redirect
+    - system
+    - taxonomy
+    - views_ui
+_core:
+  default_config_hash: OeKGIkmZA_c-t6QLH81WNQx8gDCc1MRmxaTuQgxBByU
+id: administrator
+label: administrator
+weight: 1
+is_admin: true
+permissions:
+  - 'access administration pages'
+  - 'access content'
+  - 'access content overview'
+  - 'access draggableviews'
+  - 'access site in maintenance mode'
+  - 'access site reports'
+  - 'access user profiles'
+  - 'administer CAPTCHA settings'
+  - 'administer blocks'
+  - 'administer content types'
+  - 'administer filters'
+  - 'administer image styles'
+  - 'administer menu'
+  - 'administer meta tags'
+  - 'administer modules'
+  - 'administer nodes'
+  - 'administer pathauto'
+  - 'administer permissions'
+  - 'administer recaptcha'
+  - 'administer redirects'
+  - 'administer site configuration'
+  - 'administer software updates'
+  - 'administer taxonomy'
+  - 'administer themes'
+  - 'administer url aliases'
+  - 'administer users'
+  - 'administer views'
+  - 'bypass node access'
+  - 'cancel account'
+  - 'change own username'
+  - 'create boat_inventory content'
+  - 'create boats content'
+  - 'create gear_rentals content'
+  - 'create guide content'
+  - 'create guided_overnight_trips content'
+  - 'create location content'
+  - 'create outfitting_packages content'
+  - 'create page content'
+  - 'create photo content'
+  - 'create product content'
+  - 'create promo_box content'
+  - 'create routes content'
+  - 'create sidebar_block content'
+  - 'create url aliases'
+  - 'create webform content'
+  - 'delete any boat_inventory content'
+  - 'delete any boats content'
+  - 'delete any gear_rentals content'
+  - 'delete any guide content'
+  - 'delete any guided_overnight_trips content'
+  - 'delete any location content'
+  - 'delete any outfitting_packages content'
+  - 'delete any page content'
+  - 'delete any photo content'
+  - 'delete any product content'
+  - 'delete any promo_box content'
+  - 'delete any routes content'
+  - 'delete any sidebar_block content'
+  - 'delete any webform content'
+  - 'delete own boat_inventory content'
+  - 'delete own boats content'
+  - 'delete own gear_rentals content'
+  - 'delete own guide content'
+  - 'delete own guided_overnight_trips content'
+  - 'delete own location content'
+  - 'delete own outfitting_packages content'
+  - 'delete own page content'
+  - 'delete own photo content'
+  - 'delete own product content'
+  - 'delete own promo_box content'
+  - 'delete own routes content'
+  - 'delete own sidebar_block content'
+  - 'delete own webform content'
+  - 'edit any boat_inventory content'
+  - 'edit any boats content'
+  - 'edit any gear_rentals content'
+  - 'edit any guide content'
+  - 'edit any guided_overnight_trips content'
+  - 'edit any location content'
+  - 'edit any outfitting_packages content'
+  - 'edit any page content'
+  - 'edit any photo content'
+  - 'edit any product content'
+  - 'edit any promo_box content'
+  - 'edit any routes content'
+  - 'edit any sidebar_block content'
+  - 'edit any webform content'
+  - 'edit own boat_inventory content'
+  - 'edit own boats content'
+  - 'edit own gear_rentals content'
+  - 'edit own guide content'
+  - 'edit own guided_overnight_trips content'
+  - 'edit own location content'
+  - 'edit own outfitting_packages content'
+  - 'edit own page content'
+  - 'edit own photo content'
+  - 'edit own product content'
+  - 'edit own promo_box content'
+  - 'edit own routes content'
+  - 'edit own sidebar_block content'
+  - 'edit own webform content'
+  - 'notify of path changes'
+  - 'select account cancellation method'
+  - 'skip CAPTCHA'
+  - 'use text format 1'
+  - 'use text format 2'
+  - 'use text format 3'
+  - 'use text format 5'
+  - 'use text format 7'
+  - 'use text format 8'
+  - 'use text format scripts'
+  - 'view own unpublished content'
+  - 'view the administration theme'

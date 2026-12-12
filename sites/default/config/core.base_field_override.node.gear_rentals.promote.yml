@@ -1,0 +1,22 @@
+uuid: e1406dd2-c8f4-47be-b506-d2581a8532bd
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.gear_rentals
+id: node.gear_rentals.promote
+field_name: promote
+entity_type: node
+bundle: gear_rentals
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

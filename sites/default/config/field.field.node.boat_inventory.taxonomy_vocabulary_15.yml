@@ -1,0 +1,26 @@
+uuid: 7e78343a-85d3-450a-ba40-be9991c41359
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.taxonomy_vocabulary_15
+    - node.type.boat_inventory
+    - taxonomy.vocabulary.vocabulary_15
+id: node.boat_inventory.taxonomy_vocabulary_15
+field_name: taxonomy_vocabulary_15
+entity_type: node
+bundle: boat_inventory
+label: 'Boat Inventory Category'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      vocabulary_15: vocabulary_15
+    sort:
+      field: _none
+field_type: entity_reference

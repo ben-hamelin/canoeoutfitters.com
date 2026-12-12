@@ -1,0 +1,27 @@
+uuid: dda0e946-41b7-41fa-a161-0534ca1ad74f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sidebar_blocks
+    - node.type.page
+    - node.type.sidebar_block
+id: node.page.field_sidebar_blocks
+field_name: field_sidebar_blocks
+entity_type: node
+bundle: page
+label: 'Sidebar Blocks'
+description: "Select Sidebar Blocks to include on this page.<br/>\r\nItems moved to the right side will be displayed."
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      sidebar_block: sidebar_block
+    sort:
+      field: _none
+      direction: ASC
+field_type: entity_reference

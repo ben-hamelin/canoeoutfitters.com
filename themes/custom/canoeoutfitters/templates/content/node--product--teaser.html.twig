@@ -1,0 +1,11 @@
+{% set image_src = content.field_image_cache|render|striptags|remove_comments|trim %}
+<div class="paddlesports-press-product">
+    <div class="paddlesports-press-product-image"><img src="{{ image_src }}" width="600" height="400" alt=""></div>
+    <div class="paddlesports-press-product-name">{{ label }}</div>
+    <div class="paddlesports-press-product-teaser">
+        <p>{{ content.field_trip_teaser }}&hellip; <a href="javascript:void(0);" class="paddlesports-press-product-extended-description-toggle">[VIEW MORE]</a></p>
+        <div class="paddlesports-press-product-extended-description">{{ content.body }}</div>
+    </div>
+
+    <div class="paddlesports-press-product-listing-call-to-order"><span class="mobile-cta"><a href="tel:5188911838" class="button"><span class="fa fa-phone"></span>Call to Order</a></span><span class="desktop-cta"><span class="fa fa-phone"></span>Call 518-891-1838 to Order</span></div>
+</div>

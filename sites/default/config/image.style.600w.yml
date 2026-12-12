@@ -1,0 +1,15 @@
+uuid: b6774cb5-083a-43d2-8830-83d53f79aeda
+langcode: en
+status: true
+dependencies: {  }
+name: 600w
+label: 600w
+effects:
+  a83734b1-5537-46aa-91b8-359fa7b2b2a2:
+    uuid: a83734b1-5537-46aa-91b8-359fa7b2b2a2
+    id: image_scale
+    weight: 1
+    data:
+      width: 600
+      height: null
+      upscale: false

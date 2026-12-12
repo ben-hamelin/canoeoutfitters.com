@@ -1,0 +1,27 @@
+uuid: 84799cda-ea1a-46df-96f2-e64c9a898210
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_promo_boxes
+    - node.type.page
+    - node.type.promo_box
+id: node.page.field_promo_boxes
+field_name: field_promo_boxes
+entity_type: node
+bundle: page
+label: 'Promo Boxes'
+description: "Select and order the Promo Boxes you want to include on this page.<br/>\r\nPromoboxes moved to the right hand side will be displayed.<br/>\r\nYou must select exactly three Promo Boxes or none at all."
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      promo_box: promo_box
+    sort:
+      field: _none
+      direction: ASC
+field_type: entity_reference

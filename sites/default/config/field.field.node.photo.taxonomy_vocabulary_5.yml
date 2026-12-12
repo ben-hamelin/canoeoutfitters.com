@@ -1,0 +1,26 @@
+uuid: b02e2f27-0759-4239-83b1-b51b248bd483
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.taxonomy_vocabulary_5
+    - node.type.photo
+    - taxonomy.vocabulary.vocabulary_5
+id: node.photo.taxonomy_vocabulary_5
+field_name: taxonomy_vocabulary_5
+entity_type: node
+bundle: photo
+label: 'Photo Categories'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      vocabulary_5: vocabulary_5
+    sort:
+      field: _none
+field_type: entity_reference

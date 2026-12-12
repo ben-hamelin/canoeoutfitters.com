@@ -1,0 +1,247 @@
+uuid: d1989af4-0be5-4271-9bca-c97d5efae248
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.guided_overnight_trips.body
+    - field.field.node.guided_overnight_trips.field_experience_level
+    - field.field.node.guided_overnight_trips.field_featured_guided_trips
+    - field.field.node.guided_overnight_trips.field_header_caption
+    - field.field.node.guided_overnight_trips.field_image_gallery
+    - field.field.node.guided_overnight_trips.field_include_sharing_links
+    - field.field.node.guided_overnight_trips.field_linkurl
+    - field.field.node.guided_overnight_trips.field_night_cost
+    - field.field.node.guided_overnight_trips.field_night_cost_complete
+    - field.field.node.guided_overnight_trips.field_night_dates
+    - field.field.node.guided_overnight_trips.field_night_trip_type
+    - field.field.node.guided_overnight_trips.field_page_header_image
+    - field.field.node.guided_overnight_trips.field_promo_boxes
+    - field.field.node.guided_overnight_trips.field_sidebar_blocks
+    - field.field.node.guided_overnight_trips.field_sidebar_menu_description
+    - field.field.node.guided_overnight_trips.field_sidebar_menu_title
+    - field.field.node.guided_overnight_trips.field_slide_title
+    - field.field.node.guided_overnight_trips.field_trip_night_nature
+    - field.field.node.guided_overnight_trips.field_trip_photo
+    - field.field.node.guided_overnight_trips.field_trip_teaser
+    - field.field.node.guided_overnight_trips.field_trips_boat_type
+    - field.field.node.guided_overnight_trips.field_trips_num_days
+    - image.style.thumbnail
+    - node.type.guided_overnight_trips
+  module:
+    - datetime_range
+    - image
+    - path
+    - text
+id: node.guided_overnight_trips.default
+targetEntityType: node
+bundle: guided_overnight_trips
+mode: default
+content:
+  body:
+    type: text_textarea_with_summary
+    weight: 7
+    region: content
+    settings:
+      rows: 9
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+  created:
+    type: datetime_timestamp
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_experience_level:
+    type: options_select
+    weight: 8
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_header_caption:
+    type: string_textfield
+    weight: 24
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_image_gallery:
+    type: entity_reference_autocomplete
+    weight: 9
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_linkurl:
+    type: string_textfield
+    weight: 23
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_night_cost:
+    type: number
+    weight: 10
+    region: content
+    settings:
+      placeholder: ''
+    third_party_settings: {  }
+  field_night_cost_complete:
+    type: number
+    weight: 11
+    region: content
+    settings:
+      placeholder: ''
+    third_party_settings: {  }
+  field_night_dates:
+    type: daterange_default
+    weight: 22
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_night_trip_type:
+    type: options_select
+    weight: 12
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_promo_boxes:
+    type: entity_reference_autocomplete
+    weight: 13
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_sidebar_blocks:
+    type: entity_reference_autocomplete
+    weight: 14
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_sidebar_menu_description:
+    type: string_textarea
+    weight: 15
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_sidebar_menu_title:
+    type: string_textfield
+    weight: 16
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_slide_title:
+    type: string_textfield
+    weight: 25
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_trip_night_nature:
+    type: string_textfield
+    weight: 21
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_trip_photo:
+    type: image_image
+    weight: 19
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_trip_teaser:
+    type: string_textarea
+    weight: 20
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_trips_boat_type:
+    type: options_select
+    weight: 17
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_trips_num_days:
+    type: options_select
+    weight: 18
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 5
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  promote:
+    type: boolean_checkbox
+    weight: 3
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 6
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  sticky:
+    type: boolean_checkbox
+    weight: 4
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  uid:
+    type: entity_reference_autocomplete
+    weight: 1
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  url_redirects:
+    weight: 50
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  field_featured_guided_trips: true
+  field_include_sharing_links: true
+  field_page_header_image: true

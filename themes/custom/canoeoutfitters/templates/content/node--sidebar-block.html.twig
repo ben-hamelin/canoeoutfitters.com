@@ -1,0 +1,14 @@
+
+<div class="sidebar-block freeform slide-left">
+    <div class="sidebar-freeform-block-image-details-container">
+        <div class="sidebar-freeform-block-image">{{ content.field_photo }}
+        </div>
+        <div class="sidebar-freeform-block-details">
+            <div class="sidebar-freeform-block-title">{{ label }}</div>
+            <div class="sidebar-freeform-block-teaser"><p><em>{{ content.body }}</em></p>
+            </div>
+            <div class="sidebar-freeform-block-link"><a href="{{ content.field_linkurl|render|striptags|remove_comments|trim }}" class="button">{{ content.field_button_text }}<span class="fa fa-long-arrow-right"></span></a>
+            </div>
+        </div>
+    </div>
+</div>

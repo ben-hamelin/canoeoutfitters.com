@@ -1,0 +1,19 @@
+uuid: 564e0272-e904-4d53-9af4-04a60e019b6e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_legacy_nid
+    - node.type.product
+id: node.product.field_legacy_nid
+field_name: field_legacy_nid
+entity_type: node
+bundle: product
+label: 'Legacy Nid'
+description: "adworkshop use, incase something else needs to be imported for these we've got a unique identifier"
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

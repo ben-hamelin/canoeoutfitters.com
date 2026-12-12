@@ -1,0 +1,16 @@
+uuid: b4149e8a-c5ec-4a10-b494-21dd12640d0a
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    parent: 'main-menu:0:'
+name: 'Promo Box'
+type: promo_box
+description: 'Promo Boxes are displayed at the bottom of pages in groups of three.'
+help: null
+new_revision: false
+preview_mode: 1
+display_submitted: false

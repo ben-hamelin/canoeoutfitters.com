@@ -1,0 +1,134 @@
+{# Ensure meta tags output #}
+{% set cache_bust = content|render %}
+
+
+<!-- Page Title/Hero -->
+<div class="page-title-hero-text-container clearfix">
+
+    <div class="global-width slide-bottom clearfix">
+
+        <!-- Page Title/Hero -->
+        <h1 class="page-title">{{ label }}</h1>
+
+        {% if content.field_hero_text|render|striptags|remove_comments %}
+            <div class="hero-text-sep"></div><div class="hero-text">{{ content.field_hero_text }}</div>
+        {% endif %}
+
+
+    </div> <!-- /.global-width.slide-bottom.clearfix -->
+
+    <div class="page-title-hero-sep-badge">
+        <div class="slide-bottom">
+            <img class="st-regis-canoe-outfitters-logo-badge-altered" src="/themes/custom/canoeoutfitters/assets/i/logos/st-regis-canoe-outfitters-logo-badge-altered.svg" alt="St. Regis Canoe Outfitters" />
+        </div> <!-- /.slide-bottom -->
+    </div> <!-- /.page-title-hero-sep-badge -->
+
+</div> <!-- /.page-title-hero-text-container.clearfix -->
+
+
+<!--///////////////////////////////////////////////// CONTENT BREAK ////////////////////////////////////////////////////////-->
+
+{% if content.field_page_header_image|render|striptags|remove_comments %}
+<div class="featured-slider-container slide-bottom clearfix">
+    <div id="featured-slider" class="royalSlider heroSlider rsMinW">
+        {{ content.field_page_header_image }}
+    </div> <!-- /#featured-slider.royalSlider.heroSlider.rsMinW --><!-- Featured Slider Captions -->
+    <div class="featured-slider-caption-container"></div></div> <!-- /.featured-slider-container.slide-bottom.clearfix -->
+{% endif %}
+
+<!--///////////////////////////////////////////////// CONTENT BREAK ////////////////////////////////////////////////////////-->
+
+
+<!-- Content -->
+<div class="content-container clearfix">
+
+    <div class="global-width clearfix">
+
+        <!-- Content Inner -->
+        <div class="content-container-inner">
+
+
+            <!-- Main Column -->
+            <div class="content-main">
+
+                <a id="main-content"></a>
+                <div class="page-content slide-right">
+
+                    <article class="node-863 node node-page view-mode-full clearfix">
+
+                        <div class="field field-name-body field-type-text-with-summary field-label-hidden">
+                            <div class="field-items">
+                                <div class="field-item even">
+                                    {{ content.body }}
+                                </div>
+                            </div>
+                        </div>
+
+                    </article>
+
+                    {{ content.field_form_output }}
+
+                    {{ content.field_views }}
+
+                    {# Product view if there is one #}
+                    {% set product_term_to_show = content.field_show_product_category|render|striptags|remove_comments|trim %}
+                    {% if product_term_to_show %}
+                    <div class="product-listings-container slide-right" style="opacity: 1; visibility: visible; position: relative; left: 0px;">
+                        <div class="product-listings-sep"></div>
+                        <div class="product-listings-container-inner">
+                        {{ drupal_view('product_categories', 'block', product_term_to_show) }}
+                        </div>
+                    </div>
+                    {% endif %}
+
+                    {% set youtube_id = content.field_youtube_id|render|striptags|remove_comments|trim %}
+                    {% if youtube_id %}
+                    <div class="subpage-featured-video slide-right">
+                        <div class="fitVideo">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/{{ youtube_id }}" frameborder="0" allowfullscreen></iframe></div>
+                        <div class="subpage-featured-video-sep"></div>
+                    </div> <!-- /.subpage-featured-video.slide-right --></div>
+                    {% endif %}
+
+                    <div class="addthis-container slide-right">
+                        <script type="text/javascript" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5707b7cb02975f9e"></script>
+                        <div class="addthis_native_toolbox"></div>
+                    </div>
+
+
+                    {{ drupal_view('photo_galleries', 'block_1', content.field_image_gallery|render|striptags|remove_comments|trim) }}
+
+
+
+            </div> <!-- /.content-main -->
+
+
+            <!-- Sidebar -->
+            <div class="content-sidebar">
+
+                <!-- Sidebar Block - Subnav -->
+                <div class="sidebar-block subnavigation slide-left">
+                    {% if content.field_sidebar_menu_title|render|striptags|remove_comments|trim %}
+                        <div class="subnavigation-section-info">
+                            <div class="subnavigation-section-info-inner">
+                                <div class="subnavigation-section-title">
+                                    <span class="font-icon-select-3 font-icon-select-3-e852"></span>{{ content.field_sidebar_menu_title }}
+                                </div>
+                                <div class="subnavigation-section-teaser">{{ content.field_sidebar_menu_description }}</div>
+                            </div>
+                        </div>
+                    {% endif %}
+                    <nav id="sidebarMenu" class="menuContainer">
+                        {{ sidebar_nav_block_output }}
+                    </nav>
+                </div> <!-- /.sidebar-block.subnavigation.slide-left -->
+
+                {{ content.field_sidebar_blocks }}
+
+            </div> <!-- /.content-sidebar -->
+
+        </div> <!-- /.content-container-inner -->
+
+    </div> <!-- /.global-width.clearfix -->
+
+</div> <!-- /.content-container.clearfix -->

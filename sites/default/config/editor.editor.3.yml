@@ -1,0 +1,26 @@
+uuid: b987d536-43b2-4dac-a5ed-54e232894713
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.3
+  module:
+    - ckeditor5
+format: '3'
+editor: ckeditor5
+settings:
+  toolbar:
+    items:
+      - heading
+      - bold
+      - italic
+  plugins:
+    ckeditor5_heading:
+      enabled_headings:
+        - heading2
+        - heading3
+        - heading4
+        - heading5
+        - heading6
+image_upload:
+  status: false

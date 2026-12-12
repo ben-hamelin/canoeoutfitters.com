@@ -1,0 +1,13 @@
+uuid: 3b348c76-4a35-43ae-8e20-070d2c5a3049
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: LhdsoZPL_pFas2fjaAWue4zvrQ_tEVofLYtcNec-JGM
+id: node_save_action
+label: 'Save post'
+type: node
+plugin: 'entity:save_action:node'
+configuration: {  }

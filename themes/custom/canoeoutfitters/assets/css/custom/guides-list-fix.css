@@ -1,0 +1,70 @@
+
+.align-center {
+    text-align: center!important;
+}
+.guides-list {
+    width: 100%;
+    margin: 0 0 20px 0;
+    color: #474012;
+    border-bottom: 1px dashed #c8c5b1;
+}
+.guides-list .clearfix {
+    height: 0px;
+}
+.guide {
+    overflow: hidden;
+    border-left: 1px dashed #c8c5b1;
+    border-right: 1px dashed #c8c5b1;
+}
+
+.guide:after {
+    content: " ";
+    clear: both;
+}
+.guide div {
+    font-size: 12px;
+    line-height: 1.4;
+    border-top: 1px dashed #c8c5b1;
+    padding: 8px 10px 1000px 10px;
+    text-align: left;
+    background: #fff;
+    margin-bottom: -1000px;
+}
+.guide:nth-child(even) div {
+    background: #eeeee4;
+}
+
+.guide-image, .guide-description {
+    display: inline-block;
+}
+
+.guide-image {
+    float: left;
+    width: 25%;
+}
+
+.guide-description {
+    float: right;
+    width: 75%;
+    border-left: 1px dashed #c8c5b1;
+}
+
+.guide-description p {
+    font-size: 12px!important;
+    line-height: 1.4!important;
+    padding-bottom: 2em;
+}
+
+@media only screen and (max-width: 600px) {
+    .guide-image, .guide-description {
+        float: none;
+        width:100%;
+    }
+    .guide-image {
+        background: #aead77!important;
+    }
+    .guide-description {
+        background: #fff!important;
+    }
+
+}

@@ -1,0 +1,209 @@
+{# Ensure meta tags output #}
+{% set cache_bust = content|render %}
+
+
+<!-- Page Title/Hero -->
+<div class="page-title-hero-text-container clearfix">
+
+    <div class="global-width slide-bottom clearfix">
+
+        <!-- Page Title/Hero -->
+        <h1 class="page-title">{{ label }}</h1>
+
+                <div class="hero-text-sep"></div><div class="hero-text">{{ content.field_hero_text }}</div>
+
+
+            <div class="page-title-hero-sep-badge">
+                <div class="slide-bottom">
+                    <img class="st-regis-canoe-outfitters-logo-badge-altered" src="/themes/custom/canoeoutfitters/assets/i/logos/st-regis-canoe-outfitters-logo-badge-altered.svg" alt="St. Regis Canoe Outfitters" />
+                </div> <!-- /.slide-bottom -->
+            </div> <!-- /.page-title-hero-sep-badge -->
+
+        </div> <!-- /.page-title-hero-text-container.clearfix -->
+
+    </div> <!-- /.global-width.slide-bottom.clearfix -->
+
+    <div class="page-title-hero-sep-badge">
+        <div class="slide-bottom">
+            <img class="st-regis-canoe-outfitters-logo-badge-altered" src="/themes/custom/canoeoutfitters/assets/i/logos/st-regis-canoe-outfitters-logo-badge-altered.svg" alt="St. Regis Canoe Outfitters" />
+        </div> <!-- /.slide-bottom -->
+    </div> <!-- /.page-title-hero-sep-badge -->
+
+</div> <!-- /.page-title-hero-text-container.clearfix -->
+
+
+<!--///////////////////////////////////////////////// CONTENT BREAK ////////////////////////////////////////////////////////-->
+
+
+<!-- Content -->
+<div class="content-container clearfix">
+
+    <div class="global-width clearfix">
+
+        <!-- Content Inner -->
+        <div class="content-container-inner">
+
+            <!-- Main Column -->
+            <div class="content-main full-width">
+
+                <a id="main-content"></a>
+                <div class="page-content slide-right">
+
+
+                    <article class="node node-page view-mode-full clearfix">
+
+
+                        <div class="field field-name-body field-type-text-with-summary field-label-hidden">
+                            <div class="field-items">
+                                <div class="field-item even">
+                                    {{ content.body }}
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="field field-name-field-directions field-type-text-long field-label-above">
+                            <div class="field-label">Directions:&nbsp;</div>
+                            <div class="field-items">
+                                <div class="field-item even">
+                                    {{ content.field_directions }}
+                                </div>
+                            </div>
+                        </div>
+
+                    </article>
+
+                    <div class="directions-form">
+                        <form id="directionsForm">
+                            <div class="form-item from">
+                                <label class="from-label" for="directions-from-input">From</label>
+                                <input type="text" id="directions-from-input" />
+                            </div>
+                            <div class="form-item to">
+                                <label class="to-label" for="directions-from-input">To</label>
+                                <input type="text" id="directions-to-input" value="{{ content.field_address|render|striptags|remove_comments|trim }}"/>
+                            </div>
+                            <div class="form-actions">
+                                <input type="submit" class="button" value="GET DIRECTIONS">
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="subpage-featured-map-sep"></div>
+
+                    <div id="map" style="width: 100%; height: 400px;"></div>
+
+                    <div id="directionsContainer"></div>
+
+
+            </div> <!-- /.content-main -->
+
+        </div> <!-- /.content-container-inner -->
+
+    </div> <!-- /.global-width.clearfix -->
+
+</div> <!-- /.content-container.clearfix -->
+    <script type="text/javascript" src="https://maps.google.com/maps/api/js?key=AIzaSyD8dKc8e_jOGcIjUIJouQlACWgrLPf5zWQ"></script>
+<script type="text/javascript">
+
+function getLocation(){
+    if (navigator.geolocation){
+        navigator.geolocation.getCurrentPosition(showPosition);
+    }
+}
+
+function showPosition(position) {
+    jQuery('#directions-from-input').val(position.coords.latitude + ", " + position.coords.longitude);
+}
+
+var GMDirectionService = new google.maps.DirectionsService();
+var GMDirectionsRenderer = 0;
+var map;
+
+function errorStatus(s){
+
+    if (s == 'NOT FOUND')
+    {
+        alert("No corresponding geographic location could be found for one of the specified addresses. This may be due to the fact that the address is relatively new, or it may be incorrect.");
+    }
+    else alert("An unknown error occurred.");
+
+}
+
+function getNewDirections(){
+    origin  = jQuery('#directions-from-input').val();
+    destination = jQuery('#directions-to-input').val();
+
+
+    if(origin != '' && destination != ''){
+
+        var DirectionRequest = {
+            destination: destination,
+            origin: origin,
+            travelMode: google.maps.DirectionsTravelMode.DRIVING
+        }
+
+        GMDirectionService.route(DirectionRequest,showDirectionsResult);
+        jQuery('#directionsContainer .subpage-featured-map-sep').remove();
+        jQuery('#directionsContainer').prepend('<div class="subpage-featured-map-sep"></div>');
+    }
+    else{
+        alert('Please enter a valid starting address and choose a valid destination.');
+    }
+
+}
+
+function showDirectionsResult(DirectionsResult,DirectionsStatus){
+    //google.maps.DirectionsRendererOptions object
+    var GDOptions = {
+        directions: DirectionsResult,
+        map: map,
+        panel: document.getElementById("directionsContainer")
+    }
+
+    if (GMDirectionsRenderer != 0){ //there are already results, clear them and use the new results
+        //GMDirectionsRenderer.setMap(null);
+        //GMDirectionsRenderer.setPanel(null);
+        GMDirectionsRenderer.setDirections(DirectionsResult);
+    }
+    else
+    {
+        GMDirectionsRenderer = new google.maps.DirectionsRenderer(GDOptions);
+    }
+
+    if (DirectionsStatus != 'OK') errorStatus(DirectionsStatus);
+
+}
+
+jQuery(document).ready(function(){
+
+    getLocation();
+
+    jQuery('#directionsForm').submit(function(){
+        getNewDirections();
+        return false;
+    });
+
+    var coords = { lat: {{ content.field_latitude|render|striptags|remove_comments|trim }}, lng: {{ content.field_longitude|render|striptags|remove_comments|trim }} };
+
+    map = new google.maps.Map(document.getElementById("map"), {
+        zoom: 10,
+        center: coords,
+        scrollwheel: false,
+    });
+
+    var infoWindow = new google.maps.InfoWindow({
+        content: "{{ label|render|striptags|remove_comments|trim }}<br/>{{ content.field_address|render|striptags|remove_comments|trim }}"
+    });
+
+    var marker = new google.maps.Marker({
+        position: coords,
+        map: map,
+        title: "{{ label|render|striptags|remove_comments|trim  }}"
+    });
+
+    marker.addListener("click", function() {
+        infoWindow.open(map, marker);
+    });
+
+});
+    </script>

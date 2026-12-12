@@ -1,0 +1,14 @@
+uuid: 6e3dae07-4733-46d5-9b01-cfbb8dea0cb7
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.home_page
+id: node_type_home_page
+entity_type_id: node_type
+entity_id: home_page
+action: display_page
+allow_override: 1
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

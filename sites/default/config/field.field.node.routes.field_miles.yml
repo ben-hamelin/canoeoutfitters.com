@@ -1,0 +1,22 @@
+uuid: 8ed8b612-6e71-478f-8695-82eb13e2a3b2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_miles
+    - node.type.routes
+id: node.routes.field_miles
+field_name: field_miles
+entity_type: node
+bundle: routes
+label: Miles
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: ''
+    _error_element: 'default_value_widget][field_miles][0][value'
+default_value_callback: ''
+settings: {  }
+field_type: string

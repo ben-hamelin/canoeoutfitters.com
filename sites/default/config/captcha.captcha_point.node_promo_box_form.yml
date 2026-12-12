@@ -1,0 +1,7 @@
+uuid: 74f2a526-6e44-4fc9-b0fd-b1877bf1c1b6
+langcode: en
+status: false
+dependencies: {  }
+formId: node_promo_box_form
+captchaType: default
+label: node_promo_box_form

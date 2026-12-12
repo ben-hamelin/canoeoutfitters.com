@@ -1,0 +1,19 @@
+uuid: 1390a391-0175-439f-8874-44292e8ddd38
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_gallery_title
+    - node.type.page
+id: node.page.field_gallery_title
+field_name: field_gallery_title
+entity_type: node
+bundle: page
+label: 'Gallery Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

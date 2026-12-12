@@ -1,0 +1,18 @@
+uuid: fd78a44d-373a-48bb-a7a3-da1d6d4548e9
+langcode: und
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_product_map
+field_name: field_product_map
+entity_type: node
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

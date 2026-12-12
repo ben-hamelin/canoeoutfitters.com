@@ -1,0 +1,27 @@
+uuid: 1200cfd8-c969-4c61-9475-b10de82e50c9
+langcode: en
+status: true
+dependencies: {  }
+name: 'Filtered HTML'
+format: '1'
+weight: 0
+filters:
+  filter_autop:
+    id: filter_autop
+    provider: filter
+    status: true
+    weight: 2
+    settings: {  }
+  filter_htmlcorrector:
+    id: filter_htmlcorrector
+    provider: filter
+    status: true
+    weight: 10
+    settings: {  }
+  filter_url:
+    id: filter_url
+    provider: filter
+    status: true
+    weight: 0
+    settings:
+      filter_url_length: 72

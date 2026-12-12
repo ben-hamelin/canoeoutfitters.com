@@ -1,0 +1,20 @@
+uuid: 61c02c22-d902-4097-9bee-2d17e4b04cbc
+langcode: en
+status: true
+dependencies:
+  module:
+    - datetime_range
+    - node
+id: node.field_night_dates
+field_name: field_night_dates
+entity_type: node
+type: daterange
+settings:
+  datetime_type: date
+module: datetime_range
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

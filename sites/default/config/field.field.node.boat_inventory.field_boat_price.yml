@@ -1,0 +1,22 @@
+uuid: 1c4c83a2-0edd-49d8-b0a6-dd752ad68f43
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_boat_price
+    - node.type.boat_inventory
+id: node.boat_inventory.field_boat_price
+field_name: field_boat_price
+entity_type: node
+bundle: boat_inventory
+label: Price/QTY
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: ''
+    _error_element: 'default_value_widget][field_boat_price][0][value'
+default_value_callback: ''
+settings: {  }
+field_type: string

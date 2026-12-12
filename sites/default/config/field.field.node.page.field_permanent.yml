@@ -1,0 +1,23 @@
+uuid: 4077a35d-fad7-4a36-9373-3333a08de7c2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_permanent
+    - node.type.page
+id: node.page.field_permanent
+field_name: field_permanent
+entity_type: node
+bundle: page
+label: Permanent
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: ''
+  off_label: ''
+field_type: boolean

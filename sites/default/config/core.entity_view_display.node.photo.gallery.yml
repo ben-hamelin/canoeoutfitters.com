@@ -1,0 +1,54 @@
+uuid: 5145830b-4897-401c-afd3-0ccece00b5f3
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.gallery
+    - field.field.node.photo.field_button_text
+    - field.field.node.photo.field_header_caption
+    - field.field.node.photo.field_header_image
+    - field.field.node.photo.field_linkurl
+    - field.field.node.photo.field_slide_title
+    - field.field.node.photo.taxonomy_vocabulary_5
+    - node.type.photo
+  module:
+    - image
+    - user
+id: node.photo.gallery
+targetEntityType: node
+bundle: photo
+mode: gallery
+content:
+  field_header_caption:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_header_image:
+    type: image_url
+    label: hidden
+    settings:
+      image_style: 900w
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_slide_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_button_text: true
+  field_linkurl: true
+  taxonomy_vocabulary_5: true

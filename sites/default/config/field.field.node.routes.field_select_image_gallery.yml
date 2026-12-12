@@ -1,0 +1,23 @@
+uuid: 3f72bc77-f990-478b-97db-013603599478
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_select_image_gallery
+    - node.type.routes
+  module:
+    - options
+id: node.routes.field_select_image_gallery
+field_name: field_select_image_gallery
+entity_type: node
+bundle: routes
+label: 'Select an Image Gallery'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: ''
+default_value_callback: ''
+settings: {  }
+field_type: list_string

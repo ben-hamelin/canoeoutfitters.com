@@ -1,0 +1,15 @@
+uuid: b5414702-e550-4f30-9b8d-c009f5dc0d4d
+langcode: en
+status: true
+dependencies: {  }
+name: 'Simple Textarea'
+format: '7'
+weight: 0
+filters:
+  filter_url:
+    id: filter_url
+    provider: filter
+    status: true
+    weight: 10
+    settings:
+      filter_url_length: 72

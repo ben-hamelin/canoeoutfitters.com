@@ -1,0 +1,17 @@
+uuid: 1d482efc-0a71-4165-8585-933e94a3e6dd
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: 'Sidebar Block'
+type: sidebar_block
+description: 'Output this content on the sidebar of one or more pages'
+help: null
+new_revision: false
+preview_mode: 1
+display_submitted: false

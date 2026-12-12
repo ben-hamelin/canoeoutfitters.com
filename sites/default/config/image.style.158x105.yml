@@ -1,0 +1,15 @@
+uuid: 58f5cddf-3974-498c-bb3a-ec2fd723762d
+langcode: en
+status: true
+dependencies: {  }
+name: 158x105
+label: 158x105
+effects:
+  25b6d05f-0420-42ff-bf41-b0f4e8f0a306:
+    uuid: 25b6d05f-0420-42ff-bf41-b0f4e8f0a306
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 158
+      height: 105
+      anchor: center-center

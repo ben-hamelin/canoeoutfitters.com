@@ -1,0 +1,22 @@
+uuid: 0df7e105-d581-4926-bc79-7847a9305f1d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_trip_night_nature
+    - node.type.guided_overnight_trips
+id: node.guided_overnight_trips.field_trip_night_nature
+field_name: field_trip_night_nature
+entity_type: node
+bundle: guided_overnight_trips
+label: 'Nature of Trip'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: ''
+    _error_element: 'default_value_widget][field_trip_night_nature][0][value'
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,19 @@
+uuid: 61a78164-e5d9-44ea-9524-0684e737e092
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.3
+    - node.type.webform
+  module:
+    - file
+    - filter
+    - node
+id: form_admin
+label: 'Form Admin'
+weight: 0
+is_admin: null
+permissions:
+  - 'delete own files'
+  - 'edit any webform content'
+  - 'use text format 3'

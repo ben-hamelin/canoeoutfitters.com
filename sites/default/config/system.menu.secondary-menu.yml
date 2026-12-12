@@ -1,0 +1,8 @@
+uuid: a9598fa0-a0c4-43e8-80ac-650582b816c3
+langcode: en
+status: true
+dependencies: {  }
+id: secondary-menu
+label: 'Secondary menu'
+description: 'Secondary links are often used for pages like legal notices, contact details, and other secondary navigation items that play a lesser role than primary links'
+locked: false

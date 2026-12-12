@@ -1,0 +1,53 @@
+/*
+|--------------------------------------------------------------------------
+| UItoTop jQuery Plugin 1.2
+| http://www.mattvarone.com/web-design/uitotop-jquery-plugin/
+|--------------------------------------------------------------------------
+*/
+
+  #toTop {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  padding: 8px 10px;
+  font-size: 0;
+  color: #aead77;
+  text-decoration: none;
+  text-align: right;
+  border: none;
+  border-top: 1px dashed #4c4c2f;
+  border-left: 1px dashed #4c4c2f;
+  background-color: #6e6f44;
+  overflow: hidden;
+  z-index: 999;
+  -webkit-transition: background-color .4s ease-in-out;	
+  -moz-transition: background-color .4s ease-in-out;
+  -o-transition: background-color .4s ease-in-out;
+  -ms-transition: background-color .4s ease-in-out;
+  transition: background-color .4s ease-in-out;
+  }
+
+  #toTop:hover {
+  color: #e4e4d3; 
+  background-color: #4c4c2f;	
+  }
+
+  #toTop:before {
+  content: "\f0a6";
+  font-family: FontAwesome;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 24px;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  }
+
+  #toTopHover {
+  display: none;
+  }
+
+  #toTop:active, #toTop:focus {
+  outline: none;
+  }

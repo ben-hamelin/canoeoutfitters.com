@@ -1,0 +1,22 @@
+uuid: 10732140-349f-459a-9e8c-8baede4ead5a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_gear_price
+    - node.type.gear_rentals
+id: node.gear_rentals.field_gear_price
+field_name: field_gear_price
+entity_type: node
+bundle: gear_rentals
+label: Price
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: ''
+    _error_element: 'default_value_widget][field_gear_price][0][value'
+default_value_callback: ''
+settings: {  }
+field_type: string

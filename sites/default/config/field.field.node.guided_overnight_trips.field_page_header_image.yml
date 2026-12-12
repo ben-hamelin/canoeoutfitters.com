@@ -1,0 +1,21 @@
+uuid: d45ab332-646c-4b8f-9e00-1652b2d61bea
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_page_header_image
+    - node.type.guided_overnight_trips
+id: node.guided_overnight_trips.field_page_header_image
+field_name: field_page_header_image
+entity_type: node
+bundle: guided_overnight_trips
+label: 'Header Image'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings: {  }
+field_type: entity_reference

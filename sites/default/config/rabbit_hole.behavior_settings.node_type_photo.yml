@@ -1,0 +1,14 @@
+uuid: 7e6d620d-c8ab-43a5-89f0-cbd9bdc6c2de
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.photo
+id: node_type_photo
+entity_type_id: node_type
+entity_id: photo
+action: page_redirect
+allow_override: 1
+redirect: /
+redirect_code: 301
+redirect_fallback_action: access_denied

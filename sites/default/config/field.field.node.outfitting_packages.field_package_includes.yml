@@ -1,0 +1,24 @@
+uuid: 0438be56-ba50-4502-b673-80fa1805b87b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_package_includes
+    - node.type.outfitting_packages
+  module:
+    - text
+id: node.outfitting_packages.field_package_includes
+field_name: field_package_includes
+entity_type: node
+bundle: outfitting_packages
+label: Includes
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: ''
+    _error_element: 'default_value_widget][field_package_includes][0][value'
+default_value_callback: ''
+settings: {  }
+field_type: text_long

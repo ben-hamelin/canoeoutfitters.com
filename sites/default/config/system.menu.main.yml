@@ -1,0 +1,10 @@
+uuid: a3451bd3-b0ef-47ac-8555-1dfd6119c6e4
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: Q2Ra3jfoIVk0f3SjxJX61byRQFVBAbpzYDQOiY-kno8
+id: main
+label: 'Main menu'
+description: 'Menu links are often used to show the major sections of a site. A typical representation for the menu would be tabs along the top.'
+locked: true
