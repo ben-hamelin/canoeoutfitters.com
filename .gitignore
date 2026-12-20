@@ -1,5 +1,9 @@
 # Composer-managed dependencies and generated Drupal scaffold.
 /vendor/
+/node_modules/
+/playwright-report/
+/test-results/
+/.phpunit.result.cache
 /core/
 /modules/contrib/
 /profiles/contrib/

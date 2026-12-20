@@ -14,6 +14,7 @@ description: Maintains this Composer-managed Drupal 11 site, including Drupal co
 5. Check current provider documentation for Google Maps, reCAPTCHA, analytics, and Mailgun/SMTP integrations before changing API versions, credentials, or deprecated features.
 6. The route map uses a legacy KML layer. Keep any temporary compatibility pin intact until a tested replacement is ready; prefer converting KML to GeoJSON and rendering it with a supported Maps data layer or parser.
 7. Deploy only when the user explicitly authorizes production changes. Compare production files first, deploy the smallest change, clear caches as needed, and verify the affected production page.
+8. For production dependency updates, follow `.agents/skills/production-updates/SKILL.md`; reconcile the production lockfile with the repository before changing package versions. Refresh `docs/dependency-baseline.md` after every Composer change.
 
 ## Local commands
 
