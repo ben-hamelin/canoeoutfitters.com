@@ -19,6 +19,24 @@ ddev import-db --src=/path/to/database.sql.gz
 
 The local site is available at <https://canoeoutfitters.ddev.site>.
 
+## Dependency updates and checks
+
+`composer.lock` records exact Drupal core and contributed releases. The snapshot in [docs/dependency-baseline.md](docs/dependency-baseline.md) lists the current locked versions and how to refresh it. Use `.agents/skills/production-updates/SKILL.md` for the production comparison, deployment, and GitHub branch/PR workflow. Production can have a newer lockfile than `main`; reconcile it before updating a package.
+
+Local checks:
+
+```sh
+ddev composer install
+ddev composer validate
+ddev exec vendor/bin/phpunit -c phpunit.xml.dist
+ddev drush status
+ddev npm ci
+ddev npx playwright install --with-deps chromium
+ddev npm run test:e2e
+```
+
+Playwright tests use the local DDEV URL by default. Set `PLAYWRIGHT_BASE_URL` for another local test site. GitHub Actions installs a fresh Drupal site, then runs PHPUnit and a Chromium smoke test on PRs and pushes to `main`. The CI site has no production content or credentials.
+
 ## Project code
 
 - Custom Drupal module: `modules/custom/canoe_misc`
