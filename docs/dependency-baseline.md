@@ -1,6 +1,6 @@
 # Dependency baseline
 
-Snapshot of `composer.lock` on 2026-12-20, reconciled with the production lockfile before upgrading `composer/installers` to 2.4.0. These are **locked** versions; check the live site separately to confirm installed versions. `composer.lock` remains authoritative. After an update, regenerate this list with:
+Snapshot of the live production `composer.lock` on 2026-12-20, after the production update to Drupal 11.5.1. Production `drush status` reported Drupal 11.5.1, successful bootstrap, and a connected database. These are **locked** package versions; `composer.lock` remains authoritative. After an update, regenerate this list with:
 
 ```sh
 jq -r '.packages[] | select(.name | startswith("drupal/")) | "- `\(.name)` \(.version)"' composer.lock
@@ -8,10 +8,10 @@ jq -r '.packages[] | select(.name | startswith("drupal/")) | "- `\(.name)` \(.ve
 
 ## Drupal core and contributed packages
 
-- `drupal/core` 11.4.14
-- `drupal/core-composer-scaffold` 11.4.14
-- `drupal/core-project-message` 11.4.14
-- `drupal/core-recommended` 11.4.14
+- `drupal/core` 11.5.1
+- `drupal/core-composer-scaffold` 11.5.1
+- `drupal/core-project-message` 11.5.1
+- `drupal/core-recommended` 11.5.1
 - `drupal/admin_toolbar` 3.8.0
 - `drupal/allowed_formats` 3.0.2
 - `drupal/captcha` 2.0.12
@@ -20,14 +20,14 @@ jq -r '.packages[] | select(.name | startswith("drupal/")) | "- `\(.name)` \(.ve
 - `drupal/draggableviews` 2.1.5
 - `drupal/field_group` 4.1.0
 - `drupal/mailgun` 2.1.0
-- `drupal/mailsystem` 4.5.0
+- `drupal/mailsystem` 4.6.0
 - `drupal/menu_position` 1.10.0
 - `drupal/metatag` 2.2.8
 - `drupal/mysql57` 1.0.0
 - `drupal/pathauto` 1.16.0
 - `drupal/rabbit_hole` 1.3.0
 - `drupal/recaptcha` 3.6.0
-- `drupal/redirect` 1.13.0
+- `drupal/redirect` 1.14.0
 - `drupal/sitemap` 2.6.0
 - `drupal/smtp` 1.6.0
 - `drupal/token` 1.18.0
